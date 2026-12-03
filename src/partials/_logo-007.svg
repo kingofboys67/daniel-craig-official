@@ -1,0 +1,55 @@
+<svg class="logo-007" viewBox="0 0 448 152" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="007">
+  <defs>
+    <!-- Luxury editorial ivory with crisp brushed silver-white sheen -->
+    <linearGradient id="dc007-metal" x1="0%" y1="0%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="44%" stop-color="#F4F3EF"/>
+      <stop offset="72%" stop-color="#D6DAE2"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <!-- Pure white specular highlight sweep -->
+    <linearGradient id="dc007-glint" x1="0%" y1="0%" x2="100%" y2="16%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="38%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="58%" stop-color="#E2E5EC" stop-opacity="0.72"/>
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="dc007-clip">
+      <g transform="translate(22 0) skewX(-11)">
+        <path fill-rule="evenodd" d="M36 22 H58 C77 22 87 33 87 51 V103 C87 121 77 132 58 132 H36 C17 132 7 121 7 103 V51 C7 33 17 22 36 22 Z M40 42 C32 42 28 47 28 54 V100 C28 107 32 112 40 112 H54 C62 112 66 107 66 100 V54 C66 47 62 42 54 42 Z"/>
+        <path fill-rule="evenodd" d="M124 22 H146 C165 22 175 33 175 51 V103 C175 121 165 132 146 132 H124 C105 132 95 121 95 103 V51 C95 33 105 22 124 22 Z M128 42 C120 42 116 47 116 54 V100 C116 107 120 112 128 112 H142 C150 112 154 107 154 100 V54 C154 47 150 42 142 42 Z"/>
+      </g>
+      <path fill-rule="evenodd" d="M198 22 H398 L407 14 H415 V22 H426 V39 H406 V44 H305 V57 C305 74 295 82 278 82 H247 L229 132 H199 L227 56 C230 48 231 44 222 44 H191 Z M255 45 L249 74 H276 C288 74 296 68 296 57 V45 Z"/>
+      <path d="M273 44 H281 C280 54 276 62 270 67 L265 62 C269 58 272 52 273 44 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Crisp metallic ivory + champagne-gold base fill -->
+  <g class="logo-007__fill" fill="url(#dc007-metal)">
+    <g transform="translate(22 0) skewX(-11)">
+      <path fill-rule="evenodd" d="M36 22 H58 C77 22 87 33 87 51 V103 C87 121 77 132 58 132 H36 C17 132 7 121 7 103 V51 C7 33 17 22 36 22 Z M40 42 C32 42 28 47 28 54 V100 C28 107 32 112 40 112 H54 C62 112 66 107 66 100 V54 C66 47 62 42 54 42 Z"/>
+      <path fill-rule="evenodd" d="M124 22 H146 C165 22 175 33 175 51 V103 C175 121 165 132 146 132 H124 C105 132 95 121 95 103 V51 C95 33 105 22 124 22 Z M128 42 C120 42 116 47 116 54 V100 C116 107 120 112 128 112 H142 C150 112 154 107 154 100 V54 C154 47 150 42 142 42 Z"/>
+    </g>
+    <path fill-rule="evenodd" d="M198 22 H398 L407 14 H415 V22 H426 V39 H406 V44 H305 V57 C305 74 295 82 278 82 H247 L229 132 H199 L227 56 C230 48 231 44 222 44 H191 Z M255 45 L249 74 H276 C288 74 296 68 296 57 V45 Z"/>
+    <path d="M273 44 H281 C280 54 276 62 270 67 L265 62 C269 58 272 52 273 44 Z"/>
+  </g>
+
+  <!-- Precision crisp white vector stroke for GSAP stroke-draw reveal -->
+  <g class="logo-007__stroke" fill="none" stroke="#FFFFFF" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(22 0) skewX(-11)">
+      <path class="draw-path" d="M36 22 H58 C77 22 87 33 87 51 V103 C87 121 77 132 58 132 H36 C17 132 7 121 7 103 V51 C7 33 17 22 36 22 Z"/>
+      <path class="draw-path" d="M40 42 C32 42 28 47 28 54 V100 C28 107 32 112 40 112 H54 C62 112 66 107 66 100 V54 C66 47 62 42 54 42 Z"/>
+      <path class="draw-path" d="M124 22 H146 C165 22 175 33 175 51 V103 C175 121 165 132 146 132 H124 C105 132 95 121 95 103 V51 C95 33 105 22 124 22 Z"/>
+      <path class="draw-path" d="M128 42 C120 42 116 47 116 54 V100 C116 107 120 112 128 112 H142 C150 112 154 107 154 100 V54 C154 47 150 42 142 42 Z"/>
+    </g>
+    <path class="draw-path" d="M198 22 H398 L407 14 H415 V22 H426 V39 H406 V44 H305 V57 C305 74 295 82 278 82 H247 L229 132 H199 L227 56 C230 48 231 44 222 44 H191 Z"/>
+    <path class="draw-path" d="M255 45 L249 74 H276 C288 74 296 68 296 57 V45 Z"/>
+  </g>
+
+  <!-- Sweeping champagne-gold light glint clipped strictly inside the 007 silhouette -->
+  <g clip-path="url(#dc007-clip)">
+    <rect class="logo-007__glint" x="-240" y="0" width="240" height="152" fill="url(#dc007-glint)"/>
+  </g>
+</svg>

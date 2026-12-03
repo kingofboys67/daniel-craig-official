@@ -1,0 +1,619 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://danielcraigofficial.com/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/portrait.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://danielcraigofficial.com/about</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-004d74a785.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/bio/early.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/bio/bond.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/bio/now.jpg</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/36mnx8dBbGE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Casino Royale Official Trailer (2006) James Bond Movie HD</video:title>
+      <video:description>Official Trailers — Casino Royale Official Trailer (2006) James Bond Movie HD</video:description>
+      <video:player_loc>https://www.youtube.com/embed/36mnx8dBbGE</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/BBqYaFEWBxI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Quantum of Solace (2008) Official Trailer 2, Daniel Craig, Olga Kurylenko Movie HD</video:title>
+      <video:description>Official Trailers — Quantum of Solace (2008) Official Trailer 2, Daniel Craig, Olga Kurylenko Movie HD</video:description>
+      <video:player_loc>https://www.youtube.com/embed/BBqYaFEWBxI</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/6kw1UVovByw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>SKYFALL, Official Trailer</video:title>
+      <video:description>Official Trailers — SKYFALL, Official Trailer</video:description>
+      <video:player_loc>https://www.youtube.com/embed/6kw1UVovByw</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ujmoYyEyDP8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>SPECTRE, Official Trailer, November 6</video:title>
+      <video:description>Official Trailers — SPECTRE, Official Trailer, November 6</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ujmoYyEyDP8</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/BIhNsAtPbPI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>NO TIME TO DIE Trailer, In Cinemas October 2021.</video:title>
+      <video:description>Official Trailers — NO TIME TO DIE Trailer, In Cinemas October 2021.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/BIhNsAtPbPI</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/qGqiHJTsRkQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Knives Out (2019 Movie) Official Trailer, Daniel Craig, Chris Evans, Jamie Lee Curtis</video:title>
+      <video:description>Official Trailers — Knives Out (2019 Movie) Official Trailer, Daniel Craig, Chris Evans, Jamie Lee Curtis</video:description>
+      <video:player_loc>https://www.youtube.com/embed/qGqiHJTsRkQ</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/gj5ibYSz8C0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Glass Onion: A Knives Out Mystery | Official Trailer | Netflix</video:title>
+      <video:description>Official Trailers — Glass Onion: A Knives Out Mystery | Official Trailer | Netflix</video:description>
+      <video:player_loc>https://www.youtube.com/embed/gj5ibYSz8C0</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/0hc8yz5-d5Y/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Wake Up Dead Man: A Knives Out Mystery | Official Trailer | Netflix</video:title>
+      <video:description>Official Trailers — Wake Up Dead Man: A Knives Out Mystery | Official Trailer | Netflix</video:description>
+      <video:player_loc>https://www.youtube.com/embed/0hc8yz5-d5Y</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/eknj5_0tF2s/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Queer | Official Trailer HD | A24</video:title>
+      <video:description>Official Trailers — Queer | Official Trailer HD | A24</video:description>
+      <video:player_loc>https://www.youtube.com/embed/eknj5_0tF2s</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/e5R4iepdXqo/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Layer Cake US Trailer</video:title>
+      <video:description>Official Trailers — Layer Cake US Trailer</video:description>
+      <video:player_loc>https://www.youtube.com/embed/e5R4iepdXqo</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/DqQe3OrsMKI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>THE GIRL WITH THE DRAGON TATTOO, Official Trailer, In Theaters 12/21</video:title>
+      <video:description>Official Trailers — THE GIRL WITH THE DRAGON TATTOO, Official Trailer, In Theaters 12/21</video:description>
+      <video:player_loc>https://www.youtube.com/embed/DqQe3OrsMKI</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/OuT_uh0CAf8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>MUNICH (2005) | Theatrical Trailer | Amblin</video:title>
+      <video:description>Official Trailers — MUNICH (2005) | Theatrical Trailer | Amblin</video:description>
+      <video:player_loc>https://www.youtube.com/embed/OuT_uh0CAf8</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/OreveBlLfho/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Road to Perdition (2002) Trailer #1 | Movieclips Classic Trailers</video:title>
+      <video:description>Official Trailers — Road to Perdition (2002) Trailer #1 | Movieclips Classic Trailers</video:description>
+      <video:player_loc>https://www.youtube.com/embed/OreveBlLfho</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/aPzvKH8AVf0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>LOGAN LUCKY | Official HD Trailer</video:title>
+      <video:description>Official Trailers — LOGAN LUCKY | Official HD Trailer</video:description>
+      <video:player_loc>https://www.youtube.com/embed/aPzvKH8AVf0</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/FVNR8PrtnQc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Defiance, Official® Trailer [HD]</video:title>
+      <video:description>Official Trailers — Defiance, Official® Trailer [HD]</video:description>
+      <video:player_loc>https://www.youtube.com/embed/FVNR8PrtnQc</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/LHYoOGfBObU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>The Golden Compass (2007) Official Trailer, Daniel Craig Movie</video:title>
+      <video:description>Official Trailers — The Golden Compass (2007) Official Trailer, Daniel Craig Movie</video:description>
+      <video:player_loc>https://www.youtube.com/embed/LHYoOGfBObU</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/RiPUce42iww/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>THE ADVENTURES OF TINTIN (2011) | Theatrical Trailer | Amblin</video:title>
+      <video:description>Official Trailers — THE ADVENTURES OF TINTIN (2011) | Theatrical Trailer | Amblin</video:description>
+      <video:player_loc>https://www.youtube.com/embed/RiPUce42iww</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/-0enc2VSiKE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Lara Croft: Tomb Raider (2001) ORIGINAL TRAILER [FHD]</video:title>
+      <video:description>Official Trailers — Lara Croft: Tomb Raider (2001) ORIGINAL TRAILER [FHD]</video:description>
+      <video:player_loc>https://www.youtube.com/embed/-0enc2VSiKE</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/5HsSonHZFnI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Cowboys &amp; Aliens, Trailer</video:title>
+      <video:description>Official Trailers — Cowboys &amp; Aliens, Trailer</video:description>
+      <video:player_loc>https://www.youtube.com/embed/5HsSonHZFnI</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/YUiDukwceD0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Love is the Devil (1998), trailer | BFI Blu-ray</video:title>
+      <video:description>Official Trailers — Love is the Devil (1998), trailer | BFI Blu-ray</video:description>
+      <video:player_loc>https://www.youtube.com/embed/YUiDukwceD0</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/0N8Ybys5N0s/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>The BEST Of Daniel Craig On The Graham Norton Show!</video:title>
+      <video:description>Interviews — The BEST Of Daniel Craig On The Graham Norton Show!</video:description>
+      <video:player_loc>https://www.youtube.com/embed/0N8Ybys5N0s</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/2oZdJrph3RA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>BEING JAMES BOND</video:title>
+      <video:description>Behind the Scenes &amp; Stunts — BEING JAMES BOND</video:description>
+      <video:player_loc>https://www.youtube.com/embed/2oZdJrph3RA</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ug_GRk_GJqQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>No Time To Die, Royal Premiere</video:title>
+      <video:description>Premieres &amp; Royal Events — No Time To Die, Royal Premiere</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ug_GRk_GJqQ</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/8bNXqwpm-rk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>The Daniel Craig James Bond Era Is The Weirdest Franchise Ever</video:title>
+      <video:description>Retrospectives &amp; Tributes — The Daniel Craig James Bond Era Is The Weirdest Franchise Ever</video:description>
+      <video:player_loc>https://www.youtube.com/embed/8bNXqwpm-rk</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/WMNdJG_shpg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Daniel Craig Finally Teaches Stephen Colbert The Correct Way To Say &quot;Daniel Craig&quot;</video:title>
+      <video:description>Interviews — Daniel Craig Finally Teaches Stephen Colbert The Correct Way To Say &quot;Daniel Craig&quot;</video:description>
+      <video:player_loc>https://www.youtube.com/embed/WMNdJG_shpg</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/9hevdu1vGPk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>SKYFALL (2012) | Behind the Scenes of Daniel Craig James Bond Movie</video:title>
+      <video:description>Behind the Scenes &amp; Stunts — SKYFALL (2012) | Behind the Scenes of Daniel Craig James Bond Movie</video:description>
+      <video:player_loc>https://www.youtube.com/embed/9hevdu1vGPk</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/bRAlp2qdB1M/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>The Royal World Premiere, SPECTRE 007, Only At The Movies November 12!</video:title>
+      <video:description>Premieres &amp; Royal Events — The Royal World Premiere, SPECTRE 007, Only At The Movies November 12!</video:description>
+      <video:player_loc>https://www.youtube.com/embed/bRAlp2qdB1M</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/5l7ONYhDKhQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>007, ALL OPENINGS from the Daniel Craig Era</video:title>
+      <video:description>Retrospectives &amp; Tributes — 007, ALL OPENINGS from the Daniel Craig Era</video:description>
+      <video:player_loc>https://www.youtube.com/embed/5l7ONYhDKhQ</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/jereBB0BEew/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Daniel Craig on His Last Bond Film, Watching it with the Royal Family &amp; Star on the Walk of Fame</video:title>
+      <video:description>Interviews — Daniel Craig on His Last Bond Film, Watching it with the Royal Family &amp; Star on the Walk of Fame</video:description>
+      <video:player_loc>https://www.youtube.com/embed/jereBB0BEew</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/jsZDHSAip3Y/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>No time to die.  Best movie motorcycle jump ever!</video:title>
+      <video:description>Behind the Scenes &amp; Stunts — No time to die.  Best movie motorcycle jump ever!</video:description>
+      <video:player_loc>https://www.youtube.com/embed/jsZDHSAip3Y</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/x_rRYMwSIMc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>SKYFALL Royal World Premiere Highlights</video:title>
+      <video:description>Premieres &amp; Royal Events — SKYFALL Royal World Premiere Highlights</video:description>
+      <video:player_loc>https://www.youtube.com/embed/x_rRYMwSIMc</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/DeumyOzKqgI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Adele, Skyfall (Official Lyric Video)</video:title>
+      <video:description>Retrospectives &amp; Tributes — Adele, Skyfall (Official Lyric Video)</video:description>
+      <video:player_loc>https://www.youtube.com/embed/DeumyOzKqgI</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/lfwpqPFwFb0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Daniel Craig Got Emotional After Shooting His Final Scene as James Bond | The Tonight Show</video:title>
+      <video:description>Interviews — Daniel Craig Got Emotional After Shooting His Final Scene as James Bond | The Tonight Show</video:description>
+      <video:player_loc>https://www.youtube.com/embed/lfwpqPFwFb0</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/DYOvLGvHKoY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Spectre: Mexico Dia de Muertos Set Behind the Scenes, Costumes, Make-up | ScreenSlam</video:title>
+      <video:description>Behind the Scenes &amp; Stunts — Spectre: Mexico Dia de Muertos Set Behind the Scenes, Costumes, Make-up | ScreenSlam</video:description>
+      <video:player_loc>https://www.youtube.com/embed/DYOvLGvHKoY</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/1AS-dCdYZbo/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>James Bond and The Queen London 2012 Performance</video:title>
+      <video:description>Premieres &amp; Royal Events — James Bond and The Queen London 2012 Performance</video:description>
+      <video:player_loc>https://www.youtube.com/embed/1AS-dCdYZbo</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/BboMpayJomw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Billie Eilish, No Time To Die</video:title>
+      <video:description>Retrospectives &amp; Tributes — Billie Eilish, No Time To Die</video:description>
+      <video:player_loc>https://www.youtube.com/embed/BboMpayJomw</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/5QGJ2Vz18fU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Daniel Craig &amp; Josh O&apos;Connor | Actors on Actors</video:title>
+      <video:description>Interviews — Daniel Craig &amp; Josh O&apos;Connor | Actors on Actors</video:description>
+      <video:player_loc>https://www.youtube.com/embed/5QGJ2Vz18fU</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Kd3e9R3tJzc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Casino Royale | Parkour Chase. How That Shot?</video:title>
+      <video:description>Behind the Scenes &amp; Stunts — Casino Royale | Parkour Chase. How That Shot?</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Kd3e9R3tJzc</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/rSLcTo_2gwY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>&quot;I went to 11!&quot; Glass Onion&apos;s Daniel Craig on Knives Out, Chris Evans and Doctor Strange 2 rumours</video:title>
+      <video:description>Premieres &amp; Royal Events — &quot;I went to 11!&quot; Glass Onion&apos;s Daniel Craig on Knives Out, Chris Evans and Doctor Strange 2 rumours</video:description>
+      <video:player_loc>https://www.youtube.com/embed/rSLcTo_2gwY</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/8jzDnsjYv9A/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Sam Smith, Writing&apos;s On The Wall (from Spectre) (Official Music Video)</video:title>
+      <video:description>Retrospectives &amp; Tributes — Sam Smith, Writing&apos;s On The Wall (from Spectre) (Official Music Video)</video:description>
+      <video:player_loc>https://www.youtube.com/embed/8jzDnsjYv9A</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/0wEP_NehJKM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Daniel Craig James Bond Monologue, SNL</video:title>
+      <video:description>Interviews — Daniel Craig James Bond Monologue, SNL</video:description>
+      <video:player_loc>https://www.youtube.com/embed/0wEP_NehJKM</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/FSnQwbcTdyw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>QUANTUM OF SOLACE (2008) Behind-the-Scenes (B-roll) | Daniel Craig</video:title>
+      <video:description>Behind the Scenes &amp; Stunts — QUANTUM OF SOLACE (2008) Behind-the-Scenes (B-roll) | Daniel Craig</video:description>
+      <video:player_loc>https://www.youtube.com/embed/FSnQwbcTdyw</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ZLX5QwU423c/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Daniel Craig made honorary commander in Royal Navy</video:title>
+      <video:description>Premieres &amp; Royal Events — Daniel Craig made honorary commander in Royal Navy</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ZLX5QwU423c</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/YnzgdBAKyJo/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Casino Royale, Chris Cornell, You Know My Name</video:title>
+      <video:description>Retrospectives &amp; Tributes — Casino Royale, Chris Cornell, You Know My Name</video:description>
+      <video:player_loc>https://www.youtube.com/embed/YnzgdBAKyJo</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/mjoeFMDj30s/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Daniel Craig, Luca Guadagnino, Drew Starkey, Justin Kuritzkes, and More on Queer | NYFF62</video:title>
+      <video:description>Interviews — Daniel Craig, Luca Guadagnino, Drew Starkey, Justin Kuritzkes, and More on Queer | NYFF62</video:description>
+      <video:player_loc>https://www.youtube.com/embed/mjoeFMDj30s</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/q_5MJv-Jjy0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How ‘No Time To Die’ Pulled Off James Bond’s Opening Chase | Movies Insider</video:title>
+      <video:description>Behind the Scenes &amp; Stunts — How ‘No Time To Die’ Pulled Off James Bond’s Opening Chase | Movies Insider</video:description>
+      <video:player_loc>https://www.youtube.com/embed/q_5MJv-Jjy0</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/OBcUuqmD-7w/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Casino Royale World Premiere, London 2006</video:title>
+      <video:description>Premieres &amp; Royal Events — Casino Royale World Premiere, London 2006</video:description>
+      <video:player_loc>https://www.youtube.com/embed/OBcUuqmD-7w</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/sprr4GoB6bE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>SPECTRE, The Music (Video Blog #7 ft. Sam Smith)</video:title>
+      <video:description>Retrospectives &amp; Tributes — SPECTRE, The Music (Video Blog #7 ft. Sam Smith)</video:description>
+      <video:player_loc>https://www.youtube.com/embed/sprr4GoB6bE</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/6lFcRg1LL9A/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Glass Onion Cast Tries Daniel Craig&apos;s Benoit Accent | Netflix</video:title>
+      <video:description>Interviews — Glass Onion Cast Tries Daniel Craig&apos;s Benoit Accent | Netflix</video:description>
+      <video:player_loc>https://www.youtube.com/embed/6lFcRg1LL9A</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/wm2LQO_jIm4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Daniel Craig&apos;s James Bond Farewell Speech</video:title>
+      <video:description>Behind the Scenes &amp; Stunts — Daniel Craig&apos;s James Bond Farewell Speech</video:description>
+      <video:player_loc>https://www.youtube.com/embed/wm2LQO_jIm4</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://danielcraigofficial.com/007</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-8fbef080f4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-67f7231052.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/portrait.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/casino-royale.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/quantum-of-solace.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/skyfall.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/spectre.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/no-time-to-die.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/scenes/casino-royale.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/scenes/quantum-of-solace.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/scenes/skyfall.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/scenes/spectre.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/scenes/no-time-to-die.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://danielcraigofficial.com/movies</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/power-of-one.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/kid-king-arthur.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/saint-ex.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/obsession.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/love-is-the-devil.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/elizabeth.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/the-trench.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/love-and-rage.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/some-voices.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/hotel-splendide.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/i-dreamed-of-africa.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/tomb-raider.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/road-to-perdition.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/ten-minutes-older.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/the-mother.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/sylvia.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/enduring-love.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/layer-cake.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/the-jacket.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/fateless.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/munich.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/renaissance.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/infamous.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/casino-royale.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/the-invasion.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/golden-compass.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/flashbacks-of-a-fool.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/quantum-of-solace.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/defiance.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/cowboys-aliens.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/dream-house.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/tintin.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/dragon-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/skyfall.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/spectre.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/force-awakens.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/logan-lucky.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/kings.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/knives-out.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/no-time-to-die.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/glass-onion.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/queer.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/wake-up-dead-man.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/two-for-the-money.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/narnia.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/chazelle.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://danielcraigofficial.com/pictures</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/bio/now.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/bio/bond.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/bio/early.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/bio/broadway.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/bio/chester.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/bio/everyman.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/bio/guildhall.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-0e95f3d826.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-7e2c3ce45b.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-1ded99d512.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-5831f723aa.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-d0e4257b8f.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-eed23e4b99.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-004d74a785.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-97f031c782.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-109446f9f7.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-aa3c074b95.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-01dddad96d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-42dd51b6e1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-a84eccfedf.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-503496abac.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-4caffd06ba.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-bde0a41301.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-aef7d5c603.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-2f0b573287.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-cf00842131.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-118167f1b6.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-f0ce85d9ad.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-568b9eaed7.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-1eee241f17.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-6a28f629d2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-b3b003adc8.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-76257d8d35.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-bad662320c.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-9384de79db.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-bae3a2e3b3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-bb030ab416.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-6720c143fc.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-d2b232ab03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-de85f2835b.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-c1f8d2bc4e.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-dcd4bcdbc2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-044059e4c5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-d1a8092bf1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-95165bb8a9.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-ef8e77b9bc.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-0aa9ee3e71.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-b17e92694b.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-9a1f389ece.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-df4a51aea5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-a12e6d0923.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-67f7231052.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-e727a96496.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-5de91b4c0d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-7439805ce6.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-b6f1a34015.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-afa78ecb71.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-bd56a370f8.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-87fc7985dc.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-17962e960e.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-cfcad83fd1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-f314102d49.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-9ecd603304.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-8fbef080f4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-2dd28e0db0.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-80a6c6518f.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-2cfaa12936.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-4353fc31cc.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-d33d2101ba.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-3548d45146.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-98c698eea7.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-eaa4af105c.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-f0d5f3abdd.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-b8a94ed01c.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-0c6ff17f34.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-79b386dd07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-c8bf976987.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-ae46d6ee05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-36bf83725e.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-2d7ef125a0.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-6bb1b4a5cd.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-7f9560fe14.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-1fb6746d96.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-9e52a815b4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-4c579bfac7.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-23c4fa8736.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-98b28c5d6c.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-01c6c90e85.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-395ab02619.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-3bff3a4be0.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-0f23c0226d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-f9c171187d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-4a85c64b0e.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-3b8f7bb12f.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-2b25434988.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-ef2426efc4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-86feb01ae8.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-5ce89a4be6.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-6862a351b4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-ec3041ea94.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-635a7c2c3f.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-d2c84b971b.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-e3614a021e.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-427b13c220.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-375bf710ba.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-fc67c80648.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-515989a09d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-56417605ce.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-0e6707711e.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-8427af254d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-28de225bfe.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-183c90251c.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-f3e82e4ef8.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-518d3f4649.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-5c03db3ab7.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-6022307887.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-e947b8dd4e.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-4e14ec33c3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-012d91da23.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-0c4a17e2fe.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-a239872071.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-8be057b0ce.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-ef8aba82aa.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-4f607903ab.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-1f0794697d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-828baf9d83.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-3957b9c092.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-754a6b061c.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-4366677edb.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-0879c9ef34.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-9ba58861cb.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-dfc6a75e61.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-d413719ffb.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-c8080ddae2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-6cc8e2face.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-7f890b773b.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-4cc663e7dd.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-111607728c.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-5fd2dae146.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-c240ffb961.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-39aabed644.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-776f7d3240.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-b602f6315e.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-3738e1c36f.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-ee5a92224f.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-2080a8d599.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-e11f0f1fc8.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-fa5f898903.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-9091e932f3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-acffee11de.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-6fa4661c99.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-e03d8e9e69.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-e4c77e15e5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-855f58e9ae.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-e85448ca78.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-ddb31b5ed3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-44cb99c1f8.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-5aa6359856.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-de74570b54.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-0d7f6af570.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-5f0d252901.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-b72b66ebdc.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-139e510037.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/vault/wm-4918e92fec.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/power-of-one.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/kid-king-arthur.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/saint-ex.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/love-is-the-devil.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/elizabeth.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/the-trench.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/some-voices.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/hotel-splendide.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/i-dreamed-of-africa.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/tomb-raider.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/road-to-perdition.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/ten-minutes-older.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/the-mother.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/sylvia.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/enduring-love.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/layer-cake.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/the-jacket.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/fateless.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/munich.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/renaissance.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/infamous.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/casino-royale.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/the-invasion.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/golden-compass.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/flashbacks-of-a-fool.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/quantum-of-solace.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/defiance.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/cowboys-aliens.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/dream-house.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/tintin.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/dragon-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/skyfall.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/spectre.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/force-awakens.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/logan-lucky.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/kings.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/knives-out.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/no-time-to-die.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/glass-onion.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/queer.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/wake-up-dead-man.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/narnia.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://danielcraigofficial.com/upcomings</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/two-for-the-money.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/narnia.jpg</image:loc></image:image>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/posters/chazelle.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://danielcraigofficial.com/fan-club</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://danielcraigofficial.com/assets/media/portrait.jpg</image:loc></image:image>
+  </url>
+</urlset>

@@ -1,0 +1,21 @@
+{
+  "name": "daniel-craig-official",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Daniel Craig — official website. Editorial 007 design system, Lenis + GSAP, zero-bloat static architecture.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "media": "node scripts/fetch-media.mjs",
+    "media:photos": "node scripts/fetch-media.mjs --photos",
+    "media:videos": "node scripts/fetch-media.mjs --videos",
+    "assets": "python3 scripts/build-assets.py",
+    "media:localize": "node scripts/localize-photos.mjs",
+    "qa:browser": "node scripts/browser-qa.mjs",
+    "seo": "node scripts/build.mjs",
+    "qa": "node scripts/qa.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}

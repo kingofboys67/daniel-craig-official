@@ -1,0 +1,66 @@
+<!-- ============ MODALS ============ -->
+<div class="modal dossier-modal" id="filmModal" role="dialog" aria-modal="true" aria-labelledby="fmTitle">
+  <div class="modal__bg" data-close></div>
+  <div class="modal__box dossier-sheet">
+    <div class="dossier-sheet__tabbar">
+      <div class="dossier-sheet__tab">
+        <span class="meta meta--caps num" id="fmKicker"></span>
+      </div>
+      <button class="modal__close dossier-sheet__close" data-close aria-label="Close dossier">×</button>
+    </div>
+    <div class="player" id="fmPlayer"></div>
+    <div class="fm__body">
+      <div class="fm__poster"><img id="fmPoster" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='2' height='3'/%3E" alt="" width="1000" height="1500"></div>
+      <div class="fm__editorial">
+        <div class="fm__headline">
+          <h2 id="fmTitle"></h2>
+          <span class="fm__year num" id="fmYear"></span>
+        </div>
+        <div class="fm__credits">
+          <div class="fm__credit"><span class="meta meta--caps">Director</span><b id="fmDirector"></b></div>
+          <div class="fm__credit"><span class="meta meta--caps">Daniel Craig as</span><b id="fmRole"></b></div>
+        </div>
+        <p class="fm__note-label meta meta--caps">Editorial Note</p>
+        <p class="fm__synopsis" id="fmSynopsis"></p>
+        <div class="fm__hl-wrap" id="fmHlWrap">
+          <span class="meta meta--caps">Notable Highlights</span>
+          <p class="fm__hl" id="fmHighlights"></p>
+        </div>
+      </div>
+      <div class="fm__side"><dl class="dossier" id="fmDossier"></dl></div>
+    </div>
+  </div>
+</div>
+<div class="modal video-modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="vmTitle">
+  <div class="modal__bg" data-close></div>
+  <div class="modal__box">
+    <button class="modal__close" data-close aria-label="Close">×</button>
+    <div class="player" id="vmPlayer"></div>
+    <div class="vm__meta"><h2 class="h3" id="vmTitle" style="font-size:20px"></h2><span class="meta" id="vmMeta"></span></div>
+  </div>
+</div>
+<div class="modal lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <div class="modal__bg" data-close></div>
+  <button class="modal__close" data-close aria-label="Close" style="position:fixed">×</button>
+  <button class="lb__nav lb__prev" id="lbPrev" aria-label="Previous photo">‹</button>
+  <button class="lb__nav lb__next" id="lbNext" aria-label="Next photo">›</button>
+  <div class="modal__box">
+    <img id="lbImg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E" alt="">
+    <div class="lb__cap"><p class="meta" id="lbCap"></p></div>
+  </div>
+</div>
+
+<!-- ============ MI6 EFFECTS LAYER ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="fx-distort"><feTurbulence type="fractalNoise" baseFrequency="0.008 0.02" numOctaves="1" seed="7" result="n"><animate attributeName="baseFrequency" dur="9s" values="0.008 0.02;0.012 0.03;0.008 0.02" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="14" id="fx-disp"/></filter>
+</svg>
+<div class="fx fx__vignette" aria-hidden="true"></div>
+<div class="fx fx__rifling" aria-hidden="true"></div>
+<div class="fx fx__scan" aria-hidden="true"></div>
+<canvas class="fx fx__grain" id="grain" aria-hidden="true"></canvas>
+<canvas class="fx fx__ripple" id="ripple" aria-hidden="true"></canvas>
+<div class="crosshair" id="crosshair" aria-hidden="true">
+  <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="2" fill="currentColor"/><path d="M32 2v18M32 44v18M2 32h18M44 32h18"/></svg>
+  <span class="readout" id="readout">TGT 000.0 / 000.0</span>
+</div>
+<div class="fx-banner" id="fxBanner">MI6 effects mode · engaged</div>

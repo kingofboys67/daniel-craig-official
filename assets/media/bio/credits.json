@@ -1,0 +1,51 @@
+{
+ "chester": {
+  "file": "File:Chester Eastgate Clock.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Chester_Eastgate_Clock.jpg/1280px-Chester_Eastgate_Clock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Chester_Eastgate_Clock.jpg",
+  "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+  "license": "CC BY-SA 4.0"
+ },
+ "everyman": {
+  "file": "File:Everyman Theatre, Liverpool 2018.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Everyman_Theatre%2C_Liverpool_2018.jpg/1280px-Everyman_Theatre%2C_Liverpool_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Everyman_Theatre,_Liverpool_2018.jpg",
+  "artist": "Rodhullandemu",
+  "license": "CC BY-SA 4.0"
+ },
+ "guildhall": {
+  "file": "File:Guildhall School of Music and Drama.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Guildhall_School_of_Music_and_Drama.jpg/1280px-Guildhall_School_of_Music_and_Drama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Guildhall_School_of_Music_and_Drama.jpg",
+  "artist": "TobiasRagg2001",
+  "license": "CC BY-SA 4.0"
+ },
+ "broadway": {
+  "file": "File:Daniel Craig in 2009 after A Steady Rain.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Daniel_Craig_in_2009_after_A_Steady_Rain.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Daniel_Craig_in_2009_after_A_Steady_Rain.png",
+  "artist": "Atlantic2009",
+  "license": "Public domain"
+ },
+ "bond": {
+  "file": "File:Daniel Craig avp Skyfall 2012.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Daniel_Craig_avp_Skyfall_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Daniel_Craig_avp_Skyfall_2012.jpg",
+  "artist": "Georges Biard",
+  "license": "CC BY-SA 3.0"
+ },
+ "early": {
+  "file": "File:Daniel Craig, 2007.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Daniel_Craig%2C_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Daniel_Craig,_2007.jpg",
+  "artist": "SPakhrin",
+  "license": "CC BY 2.0"
+ },
+ "c2": {
+  "file": "File:Daniel Craig - James Bond (48707836782) (cropped).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Daniel_Craig_-_James_Bond_%2848707836782%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Daniel_Craig_-_James_Bond_(48707836782)_(cropped).jpg",
+  "artist": "Peter Kudlacz",
+  "license": "CC BY 2.0"
+ }
+}

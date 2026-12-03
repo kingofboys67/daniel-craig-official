@@ -1,0 +1,191 @@
+<!-- ============ FAN CLUB ============ -->
+<section class="section page-top club" id="fan-club" aria-labelledby="club-title">
+  <div class="backwrite" aria-hidden="true"><div class="track" data-marquee>Inner Circle · Inner Circle ·</div></div>
+  <div class="club__head">
+    <nav class="meta sec-index crumbs" aria-label="Breadcrumb"><span class="num">06</span><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Fan Club</span></nav>
+    <h1 class="h2 h1-page" id="club-title" data-split>Daniel Craig · <span class="serif gold">Official Fan Club</span></h1>
+    <p class="lede" style="color:var(--mute);max-width:48ch;margin:0 auto">Membership is free. Receive premiere news, archive drops and your personal dangling 007 Lanyard Identity Pass.</p>
+  </div>
+
+  <div class="club__grid">
+    <div class="card-wrap">
+      <!-- Interactive 3D Dangling Lanyard Stage -->
+      <div class="lanyard-stage" id="lanyardStage" aria-label="Interactive 3D 007 lanyard membership pass">
+        <div class="lanyard-anchor" aria-hidden="true"><span></span></div>
+
+        <!-- Dynamic curved woven lanyard strap (updated at 60fps by pendulum physics) -->
+        <svg class="lanyard-strap" id="lanyardStrapSvg" viewBox="0 0 460 660" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="strapFabric" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#0b0c0f"/>
+              <stop offset="22%" stop-color="#1c1f26"/>
+              <stop offset="50%" stop-color="#14161c"/>
+              <stop offset="78%" stop-color="#1e2128"/>
+              <stop offset="100%" stop-color="#090a0d"/>
+            </linearGradient>
+            <linearGradient id="strapBack" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#07080a"/>
+              <stop offset="50%" stop-color="#12141a"/>
+              <stop offset="100%" stop-color="#060709"/>
+            </linearGradient>
+            <pattern id="strapWeave" width="6" height="6" patternUnits="userSpaceOnUse">
+              <path d="M0 3H6M3 0V6" stroke="rgba(255,255,255,0.035)" stroke-width="0.7"/>
+            </pattern>
+            <path id="strapTextPath" d="M230 0 Q230 75 230 150"/>
+          </defs>
+          <!-- Rear loop + Front woven ribbon -->
+          <path id="strapBackPath" d="M214 0 Q218 75 224 148 L242 148 Q246 75 248 0 Z" fill="url(#strapBack)" opacity="0.88"/>
+          <path id="strapFrontPath" d="M212 0 Q212 75 212 150 L248 150 Q248 75 248 0 Z" fill="url(#strapFabric)"/>
+          <path id="strapWeavePath" d="M212 0 Q212 75 212 150 L248 150 Q248 75 248 0 Z" fill="url(#strapWeave)"/>
+          <path id="strapEdgeL" d="M214 0 Q214 75 214 150" stroke="rgba(200,169,106,0.22)" stroke-width="1" fill="none"/>
+          <path id="strapEdgeR" d="M246 0 Q246 75 246 150" stroke="rgba(200,169,106,0.22)" stroke-width="1" fill="none"/>
+          <text fill="rgba(200,169,106,0.34)" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="500" letter-spacing="2.4">
+            <textPath href="#strapTextPath" startOffset="50%" text-anchor="middle">007 // OFFICIAL FAN CLUB</textPath>
+          </text>
+        </svg>
+
+        <!-- Swinging badge assembly (hardware clasp + matte holder + 3D flipping card) -->
+        <div class="lanyard-rig" id="lanyardRig">
+          <!-- Brushed gunmetal & champagne swivel hardware -->
+          <div class="clasp" aria-hidden="true">
+            <div class="clasp__bar"></div>
+            <div class="clasp__swivel"></div>
+            <div class="clasp__ring"></div>
+            <div class="clasp__hook"></div>
+          </div>
+
+          <!-- Interactive 3D Flippable Identity Pass -->
+          <div class="pass-shell" id="mcard" data-theme="obsidian" role="button" tabindex="0" aria-label="007 Identity Pass — drag to swing, click or press Enter to flip">
+            <div class="pass-tab" aria-hidden="true"><span class="pass-slot"></span></div>
+
+            <div class="pass-flipper" id="passFlipper">
+              <!-- FRONT FACE -->
+              <div class="pass-face pass-face--front">
+                <div class="pass-inner">
+                  <div class="pass-top">
+                    <svg class="pass-logo" viewBox="0 0 448 152" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="007">
+                      <g fill="currentColor">
+                        <g transform="translate(22 0) skewX(-11)">
+                          <path fill-rule="evenodd" d="M36 22 H58 C77 22 87 33 87 51 V103 C87 121 77 132 58 132 H36 C17 132 7 121 7 103 V51 C7 33 17 22 36 22 Z M40 42 C32 42 28 47 28 54 V100 C28 107 32 112 40 112 H54 C62 112 66 107 66 100 V54 C66 47 62 42 54 42 Z"/>
+                          <path fill-rule="evenodd" d="M124 22 H146 C165 22 175 33 175 51 V103 C175 121 165 132 146 132 H124 C105 132 95 121 95 103 V51 C95 33 105 22 124 22 Z M128 42 C120 42 116 47 116 54 V100 C116 107 120 112 128 112 H142 C150 112 154 107 154 100 V54 C154 47 150 42 142 42 Z"/>
+                        </g>
+                        <path fill-rule="evenodd" d="M198 22 H398 L407 14 H415 V22 H426 V39 H406 V44 H305 V57 C305 74 295 82 278 82 H247 L229 132 H199 L227 56 C230 48 231 44 222 44 H191 Z M255 45 L249 74 H276 C288 74 296 68 296 57 V45 Z"/>
+                        <path d="M273 44 H281 C280 54 276 62 270 67 L265 62 C269 58 272 52 273 44 Z"/>
+                      </g>
+                    </svg>
+                    <div class="pass-top__meta">
+                      <span>OFFICIAL FAN CLUB</span>
+                      <span class="pass-clearance"><i class="dot"></i>INNER CIRCLE</span>
+                    </div>
+                  </div>
+
+                  <div class="pass-portrait">
+                    <img src="/assets/media/portrait-badge.jpg" alt="Daniel Craig portrait" width="600" height="800" draggable="false">
+                    <span class="pass-you" id="cardYou"><img id="cardYouImg" alt="" draggable="false"></span>
+                    <span class="pass-chip" aria-hidden="true"></span>
+                  </div>
+
+                  <div class="pass-identity">
+                    <div class="pass-name" id="cardName">YOUR NAME</div>
+                    <div class="pass-sub">DANIEL CRAIG · AGENT PASS</div>
+                  </div>
+
+                  <div class="pass-grid">
+                    <div><span>AGENT ID</span><b id="cardId">DC-007-0000</b></div>
+                    <div><span>COUNTRY</span><b id="cardCountry">UNITED KINGDOM</b></div>
+                    <div><span>MEMBER SINCE</span><b id="cardDate">--</b></div>
+                    <div><span>FAVORITE FILM</span><b id="cardFav">SKYFALL</b></div>
+                  </div>
+                </div>
+                <div class="pass-sheen" aria-hidden="true"></div>
+              </div>
+
+              <!-- BACK FACE -->
+              <div class="pass-face pass-face--back">
+                <div class="pass-inner pass-inner--back">
+                  <div class="pass-magstripe" aria-hidden="true"></div>
+                  <div class="pass-back-top">
+                    <span>MI6 DOSSIER CREDENTIAL</span>
+                    <span class="num" id="cardBackYear">2026</span>
+                  </div>
+
+                  <div class="pass-emblem">
+                    <span class="pass-emblem__ring" aria-hidden="true"></span>
+                    <svg class="pass-logo pass-logo--lg" viewBox="0 0 448 152" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                      <g fill="currentColor">
+                        <g transform="translate(22 0) skewX(-11)">
+                          <path fill-rule="evenodd" d="M36 22 H58 C77 22 87 33 87 51 V103 C87 121 77 132 58 132 H36 C17 132 7 121 7 103 V51 C7 33 17 22 36 22 Z M40 42 C32 42 28 47 28 54 V100 C28 107 32 112 40 112 H54 C62 112 66 107 66 100 V54 C66 47 62 42 54 42 Z"/>
+                          <path fill-rule="evenodd" d="M124 22 H146 C165 22 175 33 175 51 V103 C175 121 165 132 146 132 H124 C105 132 95 121 95 103 V51 C95 33 105 22 124 22 Z M128 42 C120 42 116 47 116 54 V100 C116 107 120 112 128 112 H142 C150 112 154 107 154 100 V54 C154 47 150 42 142 42 Z"/>
+                        </g>
+                        <path fill-rule="evenodd" d="M198 22 H398 L407 14 H415 V22 H426 V39 H406 V44 H305 V57 C305 74 295 82 278 82 H247 L229 132 H199 L227 56 C230 48 231 44 222 44 H191 Z M255 45 L249 74 H276 C288 74 296 68 296 57 V45 Z"/>
+                        <path d="M273 44 H281 C280 54 276 62 270 67 L265 62 C269 58 272 52 273 44 Z"/>
+                      </g>
+                    </svg>
+                  </div>
+
+                  <p class="pass-auth">AUTHORIZED MEMBER<br><span>DANIEL CRAIG OFFICIAL FAN CLUB</span></p>
+
+                  <div class="pass-barcode">
+                    <svg viewBox="0 0 240 38" preserveAspectRatio="none" aria-hidden="true">
+                      <g fill="currentColor">
+                        <rect x="0" y="0" width="3" height="38"/><rect x="5" y="0" width="2" height="38"/><rect x="10" y="0" width="5" height="38"/>
+                        <rect x="18" y="0" width="2" height="38"/><rect x="23" y="0" width="4" height="38"/><rect x="30" y="0" width="2" height="38"/>
+                        <rect x="35" y="0" width="6" height="38"/><rect x="44" y="0" width="2" height="38"/><rect x="49" y="0" width="3" height="38"/>
+                        <rect x="56" y="0" width="5" height="38"/><rect x="64" y="0" width="2" height="38"/><rect x="69" y="0" width="3" height="38"/>
+                        <rect x="75" y="0" width="2" height="38"/><rect x="81" y="0" width="6" height="38"/><rect x="90" y="0" width="2" height="38"/>
+                        <rect x="95" y="0" width="4" height="38"/><rect x="102" y="0" width="3" height="38"/><rect x="108" y="0" width="2" height="38"/>
+                        <rect x="114" y="0" width="5" height="38"/><rect x="122" y="0" width="3" height="38"/><rect x="128" y="0" width="2" height="38"/>
+                        <rect x="134" y="0" width="6" height="38"/><rect x="143" y="0" width="2" height="38"/><rect x="148" y="0" width="4" height="38"/>
+                        <rect x="155" y="0" width="2" height="38"/><rect x="160" y="0" width="5" height="38"/><rect x="168" y="0" width="3" height="38"/>
+                        <rect x="174" y="0" width="2" height="38"/><rect x="179" y="0" width="6" height="38"/><rect x="188" y="0" width="2" height="38"/>
+                        <rect x="193" y="0" width="4" height="38"/><rect x="200" y="0" width="2" height="38"/><rect x="205" y="0" width="5" height="38"/>
+                        <rect x="214" y="0" width="2" height="38"/><rect x="219" y="0" width="4" height="38"/><rect x="226" y="0" width="2" height="38"/>
+                        <rect x="232" y="0" width="5" height="38"/>
+                      </g>
+                    </svg>
+                    <span class="pass-serial num" id="cardSerial">007-MI6-DC-007-0000</span>
+                  </div>
+
+                  <p class="pass-micro">NON-TRANSFERABLE CREDENTIAL · CHESTER · LONDON · NEW YORK · SHAKEN, NEVER STATIC</p>
+                </div>
+                <div class="pass-sheen" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="lanyard-hint meta">drag to swing · tap to flip</p>
+      </div>
+
+      <!-- Theme switcher + Wider tactile CTA actions -->
+      <div class="card-tools">
+        <div class="pills dark-pills" role="group" aria-label="Card theme">
+          <button type="button" class="pill" data-theme="obsidian" aria-pressed="true">obsidian 007</button>
+          <button type="button" class="pill" data-theme="ivory" aria-pressed="false">tuxedo ivory</button>
+          <button type="button" class="pill" data-theme="gold" aria-pressed="false">champagne gold</button>
+        </div>
+        <div class="card-actions">
+          <button type="button" class="cta cta--glass cta--sm" id="cardFlip" aria-pressed="false"><span class="cta__roll"><span>Flip Card</span></span></button>
+          <button type="button" class="cta cta--gold cta--sm" id="cardDownload"><span class="cta__roll"><span>Download Pass</span></span></button>
+        </div>
+      </div>
+    </div>
+
+    <div id="joinWrap">
+      <form class="form" id="joinForm" data-endpoint="/api/fanclub-signup" novalidate>
+        <div class="field field--full"><label for="f-name">Full Name *</label><input id="f-name" name="fullName" autocomplete="name" required maxlength="80" placeholder="James Bond"><span class="err"></span></div>
+        <div class="field"><label for="f-email">Email Address *</label><input id="f-email" name="email" type="email" autocomplete="email" required placeholder="agent@example.com"><span class="err"></span></div>
+        <div class="field"><label for="f-phone">Phone Number *</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required pattern="[+0-9 ()\-]{7,20}" placeholder="+44 20 7946 0007"><span class="err"></span></div>
+        <div class="field"><label for="f-country">Country *</label><select id="f-country" name="country" required autocomplete="country-name"><option value="">Select…</option></select><span class="err"></span></div>
+        <div class="field"><label for="f-film">Favorite Daniel Craig Film</label><select id="f-film" name="favoriteFilm"><option value="">Select…</option></select></div>
+        <div class="field field--full"><label for="f-message">Message (Optional)</label><textarea id="f-message" name="message" rows="3" maxlength="1000" placeholder="Leave a note for Daniel Craig or the Official Fan Club team…"></textarea></div>
+        <div class="field field--full"><label for="f-photo">Upload Profile Photo (Optional)</label><input id="f-photo" name="photo" type="file" accept="image/png,image/jpeg,image/webp"></div>
+        <label class="consent"><input type="checkbox" name="consent" required id="f-consent"> I agree to receive Fan Club emails and accept the privacy notice. Unsubscribe anytime.</label>
+        <input type="text" name="company" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+        <input type="hidden" name="agentId" id="f-agent">
+        <button class="cta cta--gold cta--wide" type="submit" id="joinBtn"><span class="cta__roll"><span>Register Agent</span></span></button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>

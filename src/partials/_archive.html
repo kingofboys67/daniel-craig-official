@@ -1,0 +1,21 @@
+<!-- ============ ARCHIVE ============ -->
+<section class="section on-ivory" id="archive" aria-labelledby="arch-title">
+  <div class="sec-head">
+    <div class="meta sec-index"><span class="num">05</span><i></i>media archive vault</div>
+    <h2 class="h2" id="arch-title" data-split>The vault.</h2>
+    <p class="lede">A curated archive of photographs and film — red carpets, rehearsal rooms, royal premieres and the craft behind the camera.</p>
+  </div>
+  <div class="archive-tabs" role="tablist">
+    <button role="tab" aria-selected="true" aria-controls="photoPanel" id="tabPhotos">Photos<sup id="photoTotal"></sup></button>
+    <button role="tab" aria-selected="false" aria-controls="videoPanel" id="tabVideos">Videos<sup id="videoTotal"></sup></button>
+  </div>
+  <div id="photoPanel" role="tabpanel" aria-labelledby="tabPhotos">
+    <div class="pills" id="photoFilters" role="group" aria-label="Filter photos by environment"></div>
+    <div class="masonry" id="masonry"></div>
+    <div class="more"><span class="meta" id="photoShown"></span><button class="btn" id="photoMore">Load more</button></div>
+  </div>
+  <div id="videoPanel" role="tabpanel" aria-labelledby="tabVideos" hidden>
+    <div class="pills" id="videoFilters" role="group" aria-label="Filter videos by category"></div>
+    <div class="vgrid" id="vgrid"></div>
+  </div>
+</section>

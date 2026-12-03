@@ -1,0 +1,66 @@
+#!/usr/bin/env node
+// Zero-dependency local preview server: static files + POST /api/join.
+//   node server.mjs            → http://localhost:5173
+import http from 'node:http';
+import fs from 'node:fs/promises';
+import { createReadStream } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { handleJoin } from './lib/join-handler.mjs';
+
+const ROOT = path.dirname(fileURLToPath(import.meta.url));
+const PORT = +(process.env.PORT || 5173);
+
+// load .env
+try {
+  for (const line of (await fs.readFile(path.join(ROOT, '.env'), 'utf8')).split('\n')) {
+    const m = line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/);
+    if (m && !process.env[m[1]]) process.env[m[1]] = m[2].replace(/^["']|["']$/g, '');
+  }
+} catch {}
+
+const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon', '.woff2': 'font/woff2', '.mp4': 'video/mp4', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml; charset=utf-8', '.webmanifest': 'application/manifest+json' };
+const BLOCK = /^\/(\.[^/]*|lib|scripts|src|node_modules|server\.mjs|api|package\.json|README\.md|vercel\.json)(\/|$)/;
+const hits = new Map();
+
+const server = http.createServer(async (req, res) => {
+  const url = new URL(req.url, `http://${req.headers.host}`);
+  const t0 = Date.now();
+  res.on('finish', () => console.log(`${res.statusCode} ${req.method} ${url.pathname} ${Date.now() - t0}ms`));
+
+  if (url.pathname === '/api/fanclub-signup' || url.pathname === '/api/join') {
+    if (req.method !== 'POST') { res.writeHead(405, { Allow: 'POST' }); return res.end(); }
+    const ip = req.socket.remoteAddress; const now = Date.now();
+    const h = (hits.get(ip) || []).filter((t) => now - t < 60_000); h.push(now); hits.set(ip, h);
+    if (h.length > 8) { res.writeHead(429, { 'Content-Type': 'application/json' }); return res.end('{"ok":false,"error":"Too many requests"}'); }
+    let raw = ''; for await (const c of req) { raw += c; if (raw.length > 3e6) break; }
+    let body = null; try { body = JSON.parse(raw); } catch {}
+    const out = await handleJoin(body, process.env, ROOT);
+    res.writeHead(out.status, { 'Content-Type': 'application/json' });
+    return res.end(JSON.stringify(out.body));
+  }
+
+  let p = decodeURIComponent(url.pathname);
+  if (BLOCK.test(p)) { res.writeHead(404); return res.end('Not found'); }
+  if (p.endsWith('/')) p += 'index.html';
+  let file = path.join(ROOT, path.normalize(p));
+  if (!file.startsWith(ROOT)) { res.writeHead(403); return res.end(); }
+  let stat = await fs.stat(file).catch(() => null);
+  if (!stat && !path.extname(file)) { file += '.html'; stat = await fs.stat(file).catch(() => null); }
+  if (!stat || stat.isDirectory()) {
+    res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' });
+    return createReadStream(path.join(ROOT, '404.html')).pipe(res);
+  }
+  const type = TYPES[path.extname(file).toLowerCase()] || 'application/octet-stream';
+  const headers = { 'Content-Type': type, 'Cache-Control': /\.(woff2|jpg|png|mp4|webp)$/.test(file) ? 'public, max-age=86400' : 'no-cache', 'X-Content-Type-Options': 'nosniff' };
+  // Range support so <video> can seek
+  const range = req.headers.range;
+  if (range && type === 'video/mp4') {
+    const [s, e] = range.replace('bytes=', '').split('-').map(Number); const end = e || stat.size - 1;
+    res.writeHead(206, { ...headers, 'Content-Range': `bytes ${s}-${end}/${stat.size}`, 'Accept-Ranges': 'bytes', 'Content-Length': end - s + 1 });
+    return createReadStream(file, { start: s, end }).pipe(res);
+  }
+  res.writeHead(200, { ...headers, 'Content-Length': stat.size });
+  createReadStream(file).pipe(res);
+});
+server.listen(PORT, () => console.log(`\n  007 ▸ Daniel Craig site running at http://localhost:${PORT}\n  Fan Club API: POST /api/fanclub-signup (${process.env.RESEND_API_KEY && (process.env.ADMIN_NOTIFICATION_EMAIL || process.env.FANCLUB_NOTIFY_TO) ? 'Resend active' : 'pre-domain local fallback → .data/submissions.ndjson'})\n`));

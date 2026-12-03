@@ -1,0 +1,45 @@
+<!-- ============ FAN CLUB ============ -->
+<section class="section club" id="fan-club" aria-labelledby="club-title">
+  <div class="backwrite" aria-hidden="true"><div class="track" data-marquee>Inner Circle — Inner Circle —</div></div>
+  <div class="club__head">
+    <p class="meta meta--caps sec-index"><span class="num">06</span><i></i>007 inner circle</p>
+    <h2 class="h2" id="club-title" data-split>Daniel Craig · <span class="serif gold">Official Fan Club</span></h2>
+    <p class="lede" style="color:var(--mute);max-width:46ch;margin:0 auto">Membership is free. Receive premiere news, archive drops and your personal MI6-grade digital membership card.</p>
+  </div>
+  <div class="club__grid">
+    <div class="card-wrap">
+      <div class="mcard" id="mcard" data-theme="obsidian" aria-label="Membership card preview">
+        <div class="mcard__top"><div><b>Daniel Craig</b>Official Fan Club</div><div style="text-align:right">007 Inner Circle<br><span class="red">● Clearance A</span></div></div>
+        <div class="mcard__photo"><img src="/assets/media/portrait-badge.jpg" alt="" width="300" height="400"><span class="you" id="cardYou"><img id="cardYouImg" alt=""></span></div>
+        <div class="mcard__mid"><div class="mcard__name" id="cardName">Your Name</div><div class="mcard__role">Member · Agent</div></div>
+        <div class="mcard__rows"><div><span>Agent ID</span><b id="cardId">DC-007-0000</b></div><div><span>Joined</span><b id="cardDate">--</b></div><div><span>Favourite</span><b id="cardFav">—</b></div></div>
+        <div class="mcard__seal">007</div>
+        <div class="mcard__chip"></div>
+      </div>
+      <div class="card-tools">
+        <div class="pills dark-pills" role="group" aria-label="Card theme">
+          <button class="pill" data-theme="obsidian" aria-pressed="true">obsidian 007</button>
+          <button class="pill" data-theme="ivory" aria-pressed="false">tuxedo ivory</button>
+          <button class="pill" data-theme="titanium" aria-pressed="false">titanium silver</button>
+        </div>
+        <button class="arrow-link" id="cardDownload"><span>download png</span></button>
+      </div>
+    </div>
+
+    <div id="joinWrap">
+      <form class="form" id="joinForm" novalidate>
+        <div class="field field--full"><label for="f-name">Full name *</label><input id="f-name" name="fullName" autocomplete="name" required maxlength="60"><span class="err"></span></div>
+        <div class="field"><label for="f-email">Email address *</label><input id="f-email" name="email" type="email" autocomplete="email" required><span class="err"></span></div>
+        <div class="field"><label for="f-phone">Phone number *</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required pattern="[+0-9 ()\-]{7,20}" placeholder="+44 20 7946 0007"><span class="err"></span></div>
+        <div class="field"><label for="f-country">Country *</label><select id="f-country" name="country" required autocomplete="country-name"><option value="">Select…</option></select><span class="err"></span></div>
+        <div class="field"><label for="f-film">Favorite Daniel Craig film</label><select id="f-film" name="favoriteFilm"><option value="">Select…</option></select></div>
+        <div class="field field--full"><label for="f-photo">Upload profile photo (optional)</label><input id="f-photo" name="photo" type="file" accept="image/png,image/jpeg,image/webp"></div>
+        <label class="consent"><input type="checkbox" name="consent" required id="f-consent"> I agree to receive Fan Club emails and accept the privacy notice. Unsubscribe anytime.</label>
+        <input type="text" name="company" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+        <input type="hidden" name="agentId" id="f-agent">
+        <button class="btn btn--solid" type="submit" id="joinBtn">→ Join the Inner Circle</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
