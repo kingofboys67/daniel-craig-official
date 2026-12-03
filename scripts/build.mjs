@@ -193,3 +193,18 @@ ${sorted.filter((f) => !f.cats.includes('upcoming')).map((f) => `- ${f.year} —
 ${faqs.map((f) => `### ${f.q}\n${f.a}`).join('\n\n')}
 `);
 console.log(`✓ ${PAGES.length} pages · sitemap (${PAGES.length} URLs) · robots.txt · llms.txt · ${faqs.length} FAQs`);
+
+/* ---------- assemble self-contained public/ output directory for Vercel ---------- */
+const PUB = path.join(ROOT, 'public');
+await fs.rm(PUB, { recursive: true, force: true });
+await fs.mkdir(PUB, { recursive: true });
+const ROOT_FILES = [
+  ...PAGES.map((p) => p.file),
+  '404.html', 'archive.html', 'favicon.ico', 'site.webmanifest', 'robots.txt', 'sitemap.xml', 'llms.txt',
+];
+await Promise.all([
+  ...ROOT_FILES.map((f) => fs.copyFile(path.join(ROOT, f), path.join(PUB, f))),
+  fs.cp(path.join(ROOT, 'assets'), path.join(PUB, 'assets'), { recursive: true }),
+  fs.cp(path.join(ROOT, 'data'), path.join(PUB, 'data'), { recursive: true }),
+]);
+console.log(`✓ Assembled public/ output directory (${ROOT_FILES.length} root files + assets/ + data/)`);

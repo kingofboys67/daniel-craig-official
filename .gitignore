@@ -5,6 +5,7 @@ node_modules/
 .next/
 dist/
 build/
+public/
 .data/
 .DS_Store
 .vercel
