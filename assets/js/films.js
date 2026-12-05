@@ -27,7 +27,7 @@ const SELECTED = ['skyfall', 'casino-royale', 'no-time-to-die', 'knives-out', 'q
 let films = [], byId = new Map();
 
 const posterHTML = (f, cls = '', eager = false) => f.poster
-  ? `<img src="${f.poster}" alt="${esc(f.title)} (${f.year}) poster" width="1000" height="1500" loading="${eager ? 'eager' : 'lazy'}" decoding="async" class="${cls}" data-ph-title="${esc(f.title)}" data-ph-year="${f.yearLabel || f.year}">`
+  ? `<img src="${f.poster}" alt="${esc(f.title)} ${f.year} Daniel Craig official movie poster" width="1000" height="1500" loading="${eager ? 'eager' : 'lazy'}" decoding="async" class="${cls}" data-ph-title="${esc(f.title)}" data-ph-year="${f.yearLabel || f.year}">`
   : `<div class="film__ph"><span class="meta">${f.yearLabel || f.year}</span><b>${esc(f.title)}</b><span class="meta">${esc(f.status || f.role)}</span></div>`;
 
 const folderCard = (f, rank = null, eager = false) => {

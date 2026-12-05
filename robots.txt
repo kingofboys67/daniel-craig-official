@@ -1,4 +1,4 @@
-# Daniel Craig — Official
+# Daniel Craig Official (https://danielcraigofficial.com)
 User-agent: Googlebot
 Allow: /
 
@@ -40,3 +40,4 @@ Allow: /
 Disallow: /api/
 
 Sitemap: https://danielcraigofficial.com/sitemap.xml
+Sitemap: https://danielcraigofficial.com/image-sitemap.xml

@@ -49,8 +49,8 @@ function initPhotos(photos) {
   let list = photos, shown = 0;
 
   const card = (p, i) => `
-    <figure class="ph" data-i="${i}" tabindex="0" role="button" aria-label="Open picture ${i + 1}">
-      <img src="${p.src}" alt="${esc(p.title || 'Daniel Craig')}" width="${p.w}" height="${p.h}" loading="${i < 8 ? 'eager' : 'lazy'}" decoding="async">
+    <figure class="ph" data-i="${i}" tabindex="0" role="button" aria-label="Open Daniel Craig picture ${i + 1}">
+      <img src="${p.src}" alt="${esc(p.title ? `${p.title} Daniel Craig ${p.env || ''}`.trim() : `Daniel Craig ${p.env || '4K Portrait'}`)}" width="${p.w}" height="${p.h}" loading="${i < 8 ? 'eager' : 'lazy'}" decoding="async">
     </figure>`;
 
   const renderMore = () => {

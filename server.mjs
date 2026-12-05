@@ -11,13 +11,15 @@ import { handleJoin } from './lib/join-handler.mjs';
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const PORT = +(process.env.PORT || 5173);
 
-// load .env
-try {
-  for (const line of (await fs.readFile(path.join(ROOT, '.env'), 'utf8')).split('\n')) {
-    const m = line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/);
-    if (m && !process.env[m[1]]) process.env[m[1]] = m[2].replace(/^["']|["']$/g, '');
-  }
-} catch {}
+// load .env.local (highest priority) then .env
+for (const envFile of ['.env.local', '.env']) {
+  try {
+    for (const line of (await fs.readFile(path.join(ROOT, envFile), 'utf8')).split('\n')) {
+      const m = line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/);
+      if (m && !process.env[m[1]]) process.env[m[1]] = m[2].replace(/^["']|["']$/g, '');
+    }
+  } catch {}
+}
 
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon', '.woff2': 'font/woff2', '.mp4': 'video/mp4', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml; charset=utf-8', '.webmanifest': 'application/manifest+json' };
 const BLOCK = /^\/(\.[^/]*|lib|scripts|src|node_modules|server\.mjs|api|package\.json|README\.md|vercel\.json)(\/|$)/;
@@ -63,4 +65,5 @@ const server = http.createServer(async (req, res) => {
   res.writeHead(200, { ...headers, 'Content-Length': stat.size });
   createReadStream(file).pipe(res);
 });
-server.listen(PORT, () => console.log(`\n  007 ▸ Daniel Craig site running at http://localhost:${PORT}\n  Fan Club API: POST /api/fanclub-signup (${process.env.RESEND_API_KEY && (process.env.ADMIN_NOTIFICATION_EMAIL || process.env.FANCLUB_NOTIFY_TO) ? 'Resend active' : 'pre-domain local fallback → .data/submissions.ndjson'})\n`));
+const hasResendKey = (process.env.RESEND_API_KEY || '').trim() && !/^re_(your|placeholder|xxx)/i.test((process.env.RESEND_API_KEY || '').trim());
+server.listen(PORT, () => console.log(`\n  007 ▸ Daniel Craig site running at http://localhost:${PORT}\n  Fan Club API: POST /api/fanclub-signup (${hasResendKey && (process.env.ADMIN_NOTIFICATION_EMAIL || process.env.FANCLUB_NOTIFY_TO) ? 'Resend active' : 'pre-domain local fallback → .data/submissions.ndjson'})\n`));
