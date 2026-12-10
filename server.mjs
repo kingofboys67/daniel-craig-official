@@ -66,4 +66,5 @@ const server = http.createServer(async (req, res) => {
   createReadStream(file).pipe(res);
 });
 const hasResendKey = (process.env.RESEND_API_KEY || '').trim() && !/^re_(your|placeholder|xxx)/i.test((process.env.RESEND_API_KEY || '').trim());
-server.listen(PORT, () => console.log(`\n  007 ▸ Daniel Craig site running at http://localhost:${PORT}\n  Fan Club API: POST /api/fanclub-signup (${hasResendKey && (process.env.ADMIN_NOTIFICATION_EMAIL || process.env.FANCLUB_NOTIFY_TO) ? 'Resend active' : 'pre-domain local fallback → .data/submissions.ndjson'})\n`));
+const hasInbox = Boolean(process.env.FANCLUB_INBOX_EMAIL || process.env.MANAGEMENT_INBOX_EMAIL || process.env.ADMIN_NOTIFICATION_EMAIL || process.env.FANCLUB_NOTIFY_TO);
+server.listen(PORT, () => console.log(`\n  007 ▸ Daniel Craig site running at http://localhost:${PORT}\n  Fan Club API: POST /api/fanclub-signup (${hasResendKey && hasInbox ? 'Resend active' : 'pre-domain local fallback → .data/submissions.ndjson'})\n`));
