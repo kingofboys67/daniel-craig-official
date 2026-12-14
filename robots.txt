@@ -1,4 +1,4 @@
-# Daniel Craig Official (https://danielcraigofficial.com)
+# Daniel Craig Official (https://www.danielcraigofficial.com)
 User-agent: Googlebot
 Allow: /
 
@@ -39,5 +39,5 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://danielcraigofficial.com/sitemap.xml
-Sitemap: https://danielcraigofficial.com/image-sitemap.xml
+Sitemap: https://www.danielcraigofficial.com/sitemap.xml
+Sitemap: https://www.danielcraigofficial.com/image-sitemap.xml

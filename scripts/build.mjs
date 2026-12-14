@@ -15,7 +15,7 @@ for (const envFile of ['.env.local', '.env']) {
   } catch {}
 }
 
-const SITE = (process.env.SITE_URL || 'https://danielcraigofficial.com').replace(/\/$/, '');
+const SITE = (process.env.SITE_URL || 'https://www.danielcraigofficial.com').replace(/\/$/, '');
 const INDEXNOW_KEY = 'd7c007e94a1f4c8b92e5a7f31b6d048c';
 const NEXT_PUBLIC_CONTACT_EMAIL = (process.env.NEXT_PUBLIC_CONTACT_EMAIL || '').trim();
 const attr = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;');

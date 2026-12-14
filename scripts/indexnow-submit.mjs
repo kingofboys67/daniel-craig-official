@@ -3,7 +3,7 @@
 // Submits all 7 canonical URLs to api.indexnow.org (fans out to Bing, Yandex, Seznam, Naver, Yep).
 //   node scripts/indexnow-submit.mjs             (live POST after deployment)
 //   node scripts/indexnow-submit.mjs --dry-run   (prints payload without network call)
-const HOST = 'danielcraigofficial.com';
+const HOST = 'www.danielcraigofficial.com';
 const SITE = `https://${HOST}`;
 const KEY = 'd7c007e94a1f4c8b92e5a7f31b6d048c';
 const KEY_LOCATION = `${SITE}/${KEY}.txt`;

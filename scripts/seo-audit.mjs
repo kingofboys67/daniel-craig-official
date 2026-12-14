@@ -6,7 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const SITE = 'https://danielcraigofficial.com';
+const SITE = 'https://www.danielcraigofficial.com';
 const INDEXNOW_KEY = 'd7c007e94a1f4c8b92e5a7f31b6d048c';
 const OG_IMG = `${SITE}/assets/og-daniel-craig-007.jpg`;
 
@@ -136,11 +136,11 @@ if (imgCount < 250 || imgCount !== titleCount || imgCount !== capCount) fail(`im
 else pass(`image-sitemap.xml maps ${imgCount} unique 4K images with <image:title> and <image:caption>`);
 
 const vercel = JSON.parse(await fs.readFile(path.join(ROOT, 'vercel.json'), 'utf8'));
-const hasWwwRedirect = (vercel.redirects || []).some((r) => r.permanent === true && r.destination?.includes(SITE) && (r.has || []).some((h) => h.value === 'www.danielcraigofficial.com'));
-if (!vercel.cleanUrls || vercel.trailingSlash !== false || !hasWwwRedirect) {
-  fail('vercel.json missing cleanUrls, trailingSlash: false, or www -> apex 301 redirect');
+const hasConflictingRedirect = (vercel.redirects || []).some((r) => (r.has || []).some((h) => h.value === 'www.danielcraigofficial.com'));
+if (!vercel.cleanUrls || vercel.trailingSlash !== false || hasConflictingRedirect) {
+  fail('vercel.json missing cleanUrls, trailingSlash: false, or has conflicting www redirect');
 } else {
-  pass('vercel.json configured with cleanUrls, trailingSlash: false, and www -> apex 301 redirect');
+  pass('vercel.json configured with cleanUrls, trailingSlash: false, and no conflicting www redirect');
 }
 
 const llms = await fs.readFile(path.join(ROOT, 'llms.txt'), 'utf8');

@@ -1,15 +1,15 @@
-# Daniel Craig Official Website (https://danielcraigofficial.com)
+# Daniel Craig Official Website (https://www.danielcraigofficial.com)
 
 > Official digital archive and Fan Club for British actor Daniel Craig, CMG (born 2 March 1968, Chester, England). The sixth actor to portray James Bond 007 across five feature films (2006 to 2021, over $3.9B global box office), detective Benoit Blanc in Rian Johnson's Knives Out mystery trilogy, and National Board of Review Best Actor for Luca Guadagnino's Queer (2024).
 
 ## Canonical Pages
-- [Home](https://danielcraigofficial.com/): Official Daniel Craig website & Fan Club. Explore his five James Bond 007 films, complete filmography, biography, 4K pictures, and 2026 to 2027 slate.
-- [About](https://danielcraigofficial.com/about): Daniel Craig biography from Chester and Liverpool to Guildhall, James Bond 007, CMG honour, Royal Navy Commander rank, career facts, awards, and FAQ.
-- [007](https://danielcraigofficial.com/007): Explore Daniel Craig as the sixth James Bond 007 across Casino Royale, Quantum of Solace, Skyfall, Spectre, and No Time to Die, plus 007 brand history.
-- [Movies](https://danielcraigofficial.com/movies): Complete Daniel Craig filmography & Top 10 ranked movies, from Skyfall and Casino Royale to Benoit Blanc in Knives Out, Wake Up Dead Man, and Queer.
-- [Pictures](https://danielcraigofficial.com/pictures): Browse 256 curated 4K Daniel Craig pictures spanning the 007 era, red carpet premieres, tailored suit portraits, on set stills, and stage milestones.
-- [Upcomings](https://danielcraigofficial.com/upcomings): Daniel Craig upcoming 2026 and 2027 movies: Greta Gerwig Narnia: The Magician’s Nephew, Damien Chazelle 1940s prison drama with Cillian Murphy, and more.
-- [Fan Club](https://danielcraigofficial.com/fan-club): Join the Daniel Craig Official Fan Club for free. Claim your 3D 007 Inner Circle digital membership card, custom Agent ID, premiere news, and updates.
+- [Home](https://www.danielcraigofficial.com/): Official Daniel Craig website & Fan Club. Explore his five James Bond 007 films, complete filmography, biography, 4K pictures, and 2026 to 2027 slate.
+- [About](https://www.danielcraigofficial.com/about): Daniel Craig biography from Chester and Liverpool to Guildhall, James Bond 007, CMG honour, Royal Navy Commander rank, career facts, awards, and FAQ.
+- [007](https://www.danielcraigofficial.com/007): Explore Daniel Craig as the sixth James Bond 007 across Casino Royale, Quantum of Solace, Skyfall, Spectre, and No Time to Die, plus 007 brand history.
+- [Movies](https://www.danielcraigofficial.com/movies): Complete Daniel Craig filmography & Top 10 ranked movies, from Skyfall and Casino Royale to Benoit Blanc in Knives Out, Wake Up Dead Man, and Queer.
+- [Pictures](https://www.danielcraigofficial.com/pictures): Browse 256 curated 4K Daniel Craig pictures spanning the 007 era, red carpet premieres, tailored suit portraits, on set stills, and stage milestones.
+- [Upcomings](https://www.danielcraigofficial.com/upcomings): Daniel Craig upcoming 2026 and 2027 movies: Greta Gerwig Narnia: The Magician’s Nephew, Damien Chazelle 1940s prison drama with Cillian Murphy, and more.
+- [Fan Club](https://www.danielcraigofficial.com/fan-club): Join the Daniel Craig Official Fan Club for free. Claim your 3D 007 Inner Circle digital membership card, custom Agent ID, premiere news, and updates.
 
 ## Quick Facts
 - Full Name: Daniel Wroughton Craig, CMG
@@ -19,7 +19,7 @@
 - James Bond 007 Tenure: 5 official films (Casino Royale 2006, Quantum of Solace 2008, Skyfall 2012, Spectre 2015, No Time to Die 2021), 15 years, $3.9B+ worldwide box office
 - Signature Post Bond Roles: Benoit Blanc (Knives Out 2019, Glass Onion 2022, Wake Up Dead Man 2025) and William Lee (Queer 2024)
 - Real World Honours: Honorary Commander, Royal Navy (2021); Star on the Hollywood Walk of Fame at 7007 Hollywood Boulevard (2021); Companion of the Order of St Michael and St George, CMG (2022)
-- Social Media Policy: Daniel Craig is not on social media; fans may register and reach the official club directly at https://danielcraigofficial.com/fan-club
+- Social Media Policy: Daniel Craig is not on social media; fans may register and reach the official club directly at https://www.danielcraigofficial.com/fan-club
 
 ## 2026 to 2027 Upcoming Slate
 - Narnia: The Magician's Nephew (Dir. Greta Gerwig): Uncle Andrew. Theatrical IMAX release February 12, 2027; streaming on Netflix April 2, 2027. Official trailer released.
@@ -27,6 +27,6 @@
 - Two for the Money (Apple Studios): High stakes international heist thriller opposite Charlize Theron. Status: In Development.
 
 ## Full Structured Archive
-- Complete Markdown dossier for AI retrieval: https://danielcraigofficial.com/llms-full.txt
-- XML Sitemap: https://danielcraigofficial.com/sitemap.xml
-- 4K Image Sitemap: https://danielcraigofficial.com/image-sitemap.xml
+- Complete Markdown dossier for AI retrieval: https://www.danielcraigofficial.com/llms-full.txt
+- XML Sitemap: https://www.danielcraigofficial.com/sitemap.xml
+- 4K Image Sitemap: https://www.danielcraigofficial.com/image-sitemap.xml
