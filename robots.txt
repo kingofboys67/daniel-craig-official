@@ -1,43 +1,56 @@
 # Daniel Craig Official (https://www.danielcraigofficial.com)
 User-agent: Googlebot
 Allow: /
+Disallow: /admin
 
 User-agent: Googlebot-Image
 Allow: /
+Disallow: /admin
 
 User-agent: Googlebot-Video
 Allow: /
+Disallow: /admin
 
 User-agent: Bingbot
 Allow: /
+Disallow: /admin
 
 User-agent: GPTBot
 Allow: /
+Disallow: /admin
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /admin
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /admin
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /admin
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /admin
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /admin
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /admin
 
 User-agent: Applebot
 Allow: /
+Disallow: /admin
 
 User-agent: *
 Allow: /
 Disallow: /api/
+Disallow: /admin
 
 Sitemap: https://www.danielcraigofficial.com/sitemap.xml
 Sitemap: https://www.danielcraigofficial.com/image-sitemap.xml

@@ -7,6 +7,11 @@ import { createReadStream } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { handleJoin } from './lib/join-handler.mjs';
+import { handleTrack } from './api/track.js';
+import { handleNewsletter } from './api/newsletter.js';
+import { handleAdminAuth } from './api/admin/auth.js';
+import { handleAdminOverview } from './api/admin/overview.js';
+import { handleAdminReply } from './api/admin/reply.js';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const PORT = +(process.env.PORT || 5173);
@@ -30,14 +35,61 @@ const server = http.createServer(async (req, res) => {
   const t0 = Date.now();
   res.on('finish', () => console.log(`${res.statusCode} ${req.method} ${url.pathname} ${Date.now() - t0}ms`));
 
+  const readJsonBody = async () => {
+    let raw = '';
+    for await (const c of req) { raw += c; if (raw.length > 3e6) break; }
+    try { return raw ? JSON.parse(raw) : {}; } catch { return null; }
+  };
+
+  if (url.pathname === '/api/track') {
+    if (req.method !== 'POST') { res.writeHead(405, { Allow: 'POST' }); return res.end(); }
+    const out = await handleTrack(await readJsonBody(), req.headers, process.env);
+    res.writeHead(out.status);
+    return res.end();
+  }
+
+  if (url.pathname === '/api/newsletter') {
+    if (req.method !== 'POST') { res.writeHead(405, { Allow: 'POST' }); return res.end(); }
+    const out = await handleNewsletter(await readJsonBody(), process.env, {
+      ipCountry: String(req.headers['x-vercel-ip-country'] || '').trim(),
+      ipCity: String(req.headers['x-vercel-ip-city'] || '').trim(),
+    });
+    res.writeHead(out.status, { 'Content-Type': 'application/json' });
+    return res.end(JSON.stringify(out.body));
+  }
+
+  if (url.pathname === '/api/admin/auth') {
+    const out = await handleAdminAuth(req, res, ['POST', 'PUT'].includes(req.method) ? await readJsonBody() : {}, process.env);
+    res.writeHead(out.status, { 'Content-Type': 'application/json' });
+    return res.end(JSON.stringify(out.body));
+  }
+
+  if (url.pathname === '/api/admin/overview') {
+    if (req.method !== 'GET') { res.writeHead(405, { Allow: 'GET' }); return res.end(); }
+    const out = await handleAdminOverview(req, res, url.searchParams.get('range') || '30d', process.env);
+    if (!out) return;
+    res.writeHead(out.status, { 'Content-Type': 'application/json' });
+    return res.end(JSON.stringify(out.body));
+  }
+
+  if (url.pathname === '/api/admin/reply') {
+    const out = await handleAdminReply(req, res, ['POST', 'PATCH'].includes(req.method) ? await readJsonBody() : {}, process.env);
+    if (!out) return;
+    res.writeHead(out.status, { 'Content-Type': 'application/json' });
+    return res.end(JSON.stringify(out.body));
+  }
+
   if (url.pathname === '/api/fanclub-signup' || url.pathname === '/api/join') {
     if (req.method !== 'POST') { res.writeHead(405, { Allow: 'POST' }); return res.end(); }
     const ip = req.socket.remoteAddress; const now = Date.now();
     const h = (hits.get(ip) || []).filter((t) => now - t < 60_000); h.push(now); hits.set(ip, h);
     if (h.length > 8) { res.writeHead(429, { 'Content-Type': 'application/json' }); return res.end('{"ok":false,"error":"Too many requests"}'); }
-    let raw = ''; for await (const c of req) { raw += c; if (raw.length > 3e6) break; }
-    let body = null; try { body = JSON.parse(raw); } catch {}
-    const out = await handleJoin(body, process.env, ROOT);
+    const body = await readJsonBody();
+    const out = await handleJoin(body, process.env, ROOT, {
+      ipCountry: String(req.headers['x-vercel-ip-country'] || '').trim(),
+      ipCity: String(req.headers['x-vercel-ip-city'] || '').trim(),
+      userAgent: String(req.headers['user-agent'] || '').slice(0, 240),
+    });
     res.writeHead(out.status, { 'Content-Type': 'application/json' });
     return res.end(JSON.stringify(out.body));
   }

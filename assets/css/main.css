@@ -1952,3 +1952,19 @@ html:not(.js) .curtain { display: none; }
   #home .hero__scroll { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .curtain { display: none; } }
+
+/* ---------- Footer Official Dispatch Newsletter ---------- */
+.nl { margin-top: 14px; display: flex; flex-direction: column; gap: 10px; max-width: 360px; }
+.nl__fields { display: grid; grid-template-columns: 1fr; gap: 8px; }
+.nl__in {
+  width: 100%; box-sizing: border-box; height: 40px; padding: 0 12px;
+  background: rgba(255, 255, 255, .04); border: 1px solid rgba(255, 255, 255, .14);
+  border-radius: 6px; color: #F4F3EF; font: 400 13px/1.2 'Inter Tight', system-ui, sans-serif;
+  transition: border-color .2s, background-color .2s;
+}
+.nl__in::placeholder { color: rgba(244, 243, 239, .45); }
+.nl__in:focus { outline: none; border-color: #C8A86B; background: rgba(255, 255, 255, .07); }
+.nl__hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.nl__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 2px; }
+.nl__actions .foot__cta { margin-top: 0; }
+.nl__status { margin: 0; min-height: 16px; font-size: 11px; letter-spacing: .04em; text-transform: none; }

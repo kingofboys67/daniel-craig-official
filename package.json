@@ -4,7 +4,9 @@
   "private": true,
   "description": "Daniel Craig — official website. Editorial 007 design system, Lenis + GSAP, zero-bloat static architecture.",
   "type": "module",
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "dev": "node server.mjs",
     "start": "node server.mjs",
@@ -17,5 +19,8 @@
     "seo": "node scripts/build.mjs",
     "qa": "node scripts/qa.mjs",
     "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
   }
 }

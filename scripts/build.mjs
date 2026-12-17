@@ -484,7 +484,7 @@ const bots = [
 ];
 await fs.writeFile(
   path.join(ROOT, 'robots.txt'),
-  `# Daniel Craig Official (${SITE})\n${bots.map((b) => `User-agent: ${b}\nAllow: /\n`).join('\n')}\nUser-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${SITE}/sitemap.xml\nSitemap: ${SITE}/image-sitemap.xml\n`,
+  `# Daniel Craig Official (${SITE})\n${bots.map((b) => `User-agent: ${b}\nAllow: /\nDisallow: /admin\n`).join('\n')}\nUser-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /admin\n\nSitemap: ${SITE}/sitemap.xml\nSitemap: ${SITE}/image-sitemap.xml\n`,
 );
 
 /* ---------- GEO Authority Files: llms.txt & llms-full.txt ---------- */
@@ -570,7 +570,7 @@ await fs.rm(PUB, { recursive: true, force: true });
 await fs.mkdir(PUB, { recursive: true });
 const ROOT_FILES = [
   ...PAGES.map((p) => p.file),
-  '404.html', 'archive.html', 'favicon.ico', 'site.webmanifest',
+  'admin.html', '404.html', 'archive.html', 'favicon.ico', 'site.webmanifest',
   'robots.txt', 'sitemap.xml', 'image-sitemap.xml', 'llms.txt', 'llms-full.txt',
   `${INDEXNOW_KEY}.txt`,
 ];

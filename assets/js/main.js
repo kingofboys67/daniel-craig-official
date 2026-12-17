@@ -350,12 +350,72 @@ const LEGACY = { '#section-007': '/007', '#about': '/about', '#faq': '/about#faq
 if (location.pathname === '/' && LEGACY[location.hash]) location.replace(LEGACY[location.hash]);
 if (location.pathname === '/archive' || location.pathname === '/archive.html') location.replace('/pictures');
 
+/* ---------- Lightweight visitor traffic beacon & footer newsletter ---------- */
+function trackVisit() {
+  try {
+    if (location.pathname.startsWith('/admin')) return;
+    let sid = sessionStorage.getItem('dc-sid');
+    if (!sid) {
+      sid = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+      sessionStorage.setItem('dc-sid', sid);
+    }
+    const qs = new URLSearchParams(location.search);
+    const body = JSON.stringify({
+      path: location.pathname || '/',
+      referrer: document.referrer || '',
+      utmSource: qs.get('utm_source') || '',
+      utmMedium: qs.get('utm_medium') || '',
+      utmCampaign: qs.get('utm_campaign') || '',
+      sid,
+    });
+    if (navigator.sendBeacon) {
+      navigator.sendBeacon('/api/track', new Blob([body], { type: 'application/json' }));
+    } else {
+      fetch('/api/track', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body, keepalive: true }).catch(() => {});
+    }
+  } catch {}
+}
+
+function initNewsletter() {
+  const form = $('#newsletterForm'); if (!form) return;
+  const statusEl = $('#nlStatus'); const btn = $('#nlBtn');
+  const setStatus = (msg, err) => { if (!statusEl) return; statusEl.textContent = msg; statusEl.style.color = err ? '#ff6b70' : '#C8A86B'; };
+  const setLabel = (t) => { const s = btn?.querySelector('.cta__roll span'); if (s) s.textContent = t; else if (btn) btn.textContent = t; };
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault(); setStatus('');
+    const name = ($('#nl-name')?.value || '').trim();
+    const email = ($('#nl-email')?.value || '').trim();
+    const company = (form.querySelector('[name="company"]')?.value || '').trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+      setStatus('Enter a valid email address.', true); $('#nl-email')?.focus(); return;
+    }
+    if (btn) btn.disabled = true; setLabel('Sending…');
+    try {
+      const r = await fetch('/api/newsletter', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ name, email, company, source: location.pathname || '/' }),
+      });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || j.ok === false) throw new Error(j.error || `HTTP ${r.status}`);
+      form.reset();
+      setStatus(j.delivered ? 'Subscribed — check your inbox for confirmation.' : 'Subscribed — added to the dispatch list.');
+    } catch (err) {
+      setStatus(err.message || 'Could not subscribe right now.', true);
+    } finally {
+      if (btn) btn.disabled = false; setLabel('Subscribe');
+    }
+  });
+}
+
 const page = document.body.dataset.page;
+trackVisit();
 await Promise.all([hero(), initFilms().catch((e) => console.warn('films', e))]);
 choreography();
 if ($('#masonry')) initArchive().catch((e) => console.warn('archive', e));
 if ($('#heritageList') || $('#sceneFrames') || $('[data-editorial-photo]')) initBond007();
 initFanClub();
+initNewsletter();
 addEventListener('load', () => ST.refresh());
 if (location.hash && $(location.hash)) setTimeout(() => scrollTo(location.hash), 500);
 if (page === 'movies') { const q = new URLSearchParams(location.search).get('q'); const s = $('#filmSearch'); if (q && s) { s.value = q; s.dispatchEvent(new Event('input')); } }
