@@ -17,6 +17,7 @@
     "media:localize": "node scripts/localize-photos.mjs",
     "qa:browser": "node scripts/browser-qa.mjs",
     "seo": "node scripts/build.mjs",
+    "aeo": "node scripts/aeo-audit.mjs",
     "qa": "node scripts/qa.mjs",
     "build": "node scripts/build.mjs"
   },

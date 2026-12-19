@@ -118,6 +118,13 @@ const organization = {
   },
   image: `${SITE}/assets/og-daniel-craig-007.jpg`,
   description: 'Official Daniel Craig archive, 007 dossier, complete filmography, 4K gallery, and 007 Inner Circle Fan Club.',
+  contactPoint: {
+    '@type': 'ContactPoint',
+    contactType: 'Fan Club & Management',
+    email: 'fanclub@danielcraigofficial.com',
+    url: `${SITE}/fan-club`,
+    availableLanguage: 'English',
+  },
 };
 
 const person = {
@@ -132,6 +139,10 @@ const person = {
   birthPlace: { '@type': 'Place', name: 'Chester, England' },
   nationality: { '@type': 'Country', name: 'United Kingdom' },
   jobTitle: 'Actor',
+  hasOccupation: { '@type': 'Occupation', name: 'Actor' },
+  disambiguatingDescription: 'English actor (born 1968), sixth James Bond 007 and detective Benoit Blanc in the Knives Out trilogy',
+  knowsLanguage: 'en-GB',
+  mainEntityOfPage: `${SITE}/about`,
   gender: 'Male',
   spouse: { '@type': 'Person', name: 'Rachel Weisz' },
   alumniOf: [
@@ -150,6 +161,8 @@ const person = {
     'https://www.wikidata.org/wiki/Q4547',
     'https://en.wikipedia.org/wiki/Daniel_Craig',
     'https://www.imdb.com/name/nm0185819/',
+    'https://www.themoviedb.org/person/8784-daniel-craig',
+    'https://www.britannica.com/biography/Daniel-Craig',
   ],
   description: 'British actor best known as the sixth James Bond 007 across five films (2006 to 2021, over $3.9B worldwide), detective Benoit Blanc in the Knives Out trilogy, and William Lee in Queer.',
 };
@@ -188,6 +201,7 @@ const webpage = (p) => ({
   about: { '@id': `${SITE}/#person` },
   breadcrumb: { '@id': `${url(p)}#breadcrumb` },
   primaryImageOfPage: { '@type': 'ImageObject', url: `${SITE}/assets/og-daniel-craig-007.jpg` },
+  speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.lede', '[data-aeo-answer]'] },
   dateModified: today,
   inLanguage: 'en-GB',
 });
@@ -237,28 +251,26 @@ const upcomingAndRecent = [
   ...films.filter((f) => f.cats.includes('upcoming')),
 ].filter(Boolean);
 
-const aboutHtml = await read('src/pages/about.html');
-const aboutFaqs = [...aboutHtml.matchAll(/<details><summary>(.*?)<\/summary><p>(.*?)<\/p><\/details>/gs)]
+const parseFaqs = (html) => [...html.matchAll(/<details><summary>(.*?)<\/summary><p[^>]*>(.*?)<\/p><\/details>/gs)]
   .map((m) => ({ q: strip(m[1]), a: strip(m[2]) }));
 
-const bondFaqs = [
-  {
-    q: 'How many James Bond movies did Daniel Craig make?',
-    a: 'Daniel Craig starred in five official Eon Productions James Bond 007 films between 2006 and 2021: Casino Royale, Quantum of Solace, Skyfall, Spectre, and No Time to Die. Together they grossed more than $3.9 billion worldwide.',
-  },
-  {
-    q: 'What order are Daniel Craig’s 007 movies in?',
-    a: 'Daniel Craig’s five James Bond films form one continuous serialized story in chronological release order: 1. Casino Royale (2006), 2. Quantum of Solace (2008), 3. Skyfall (2012), 4. Spectre (2015), and 5. No Time to Die (2021).',
-  },
-  {
-    q: 'Who replaced Daniel Craig as James Bond?',
-    a: 'Daniel Craig concluded his fifteen year tenure as 007 in No Time to Die (2021). As the franchise transitions into its seventh Bond era under Amazon MGM Studios, his grounded, serialized five film arc remains the modern benchmark for James Bond.',
-  },
-  {
-    q: 'What real life James Bond honours did Daniel Craig receive?',
-    a: 'Daniel Craig received the same real world British honours associated with Ian Fleming’s Commander James Bond: appointment as Honorary Commander in the Royal Navy in 2021 and Companion of the Order of St Michael and St George (CMG) in the 2022 New Year Honours.',
-  },
-];
+const aboutHtml = await read('src/pages/about.html');
+const bondHtml = await read('src/pages/007.html');
+const moviesHtml = await read('src/pages/movies.html');
+const upcomingsHtml = await read('src/pages/upcomings.html');
+const fanclubHtml = await read('src/pages/fan-club.html');
+
+const aboutFaqs = parseFaqs(aboutHtml);
+const bondFaqs = parseFaqs(bondHtml);
+const moviesFaqs = parseFaqs(moviesHtml);
+const upcomingsFaqs = parseFaqs(upcomingsHtml);
+const fanclubFaqs = parseFaqs(fanclubHtml);
+
+const faqNode = (id, items) => ({
+  '@type': 'FAQPage',
+  '@id': `${SITE}${id}`,
+  mainEntity: items.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+});
 
 const bondArticle = {
   '@type': 'Article',
@@ -274,6 +286,7 @@ const bondArticle = {
   publisher: { '@id': `${SITE}/#organization` },
   about: [{ '@id': `${SITE}/#person` }, { '@type': 'Thing', name: 'James Bond 007' }],
   mainEntityOfPage: { '@id': `${SITE}/007#webpage` },
+  speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.lede', '[data-aeo-answer]'] },
   datePublished: '2026-01-01',
   dateModified: today,
   inLanguage: 'en-GB',
@@ -297,32 +310,23 @@ const imageGallery = {
 
 const extra = {
   home: [person, organization, website],
-  about: [
-    person,
-    {
-      '@type': 'FAQPage',
-      '@id': `${SITE}/about#faq`,
-      mainEntity: aboutFaqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
-    },
-  ],
+  about: [person, faqNode('/about#faq', aboutFaqs)],
   '007': [
     bondArticle,
     itemList('Daniel Craig James Bond 007 Films', bondFilms, '/007#craig-films'),
-    {
-      '@type': 'FAQPage',
-      '@id': `${SITE}/007#faq`,
-      mainEntity: bondFaqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
-    },
+    faqNode('/007#faq', bondFaqs),
   ],
   movies: [
     itemList('Top 10 Ranked Daniel Craig Films', top10Films, '/movies#top-10'),
     itemList('Complete Daniel Craig Filmography', sorted, '/movies#filmography'),
+    faqNode('/movies#faq', moviesFaqs),
   ],
   pictures: [imageGallery],
   upcomings: [
     itemList('Daniel Craig 2025 to 2027 Upcoming and Recent Releases', upcomingAndRecent, '/upcomings#upcoming-dossiers'),
+    faqNode('/upcomings#faq', upcomingsFaqs),
   ],
-  'fan-club': [organization],
+  'fan-club': [organization, faqNode('/fan-club#faq', fanclubFaqs)],
 };
 
 /* ---------- render pages ---------- */
@@ -479,15 +483,56 @@ await fs.writeFile(path.join(ROOT, 'image-sitemap.xml'), `<?xml version="1.0" en
 /* ---------- robots.txt ---------- */
 const bots = [
   'Googlebot', 'Googlebot-Image', 'Googlebot-Video', 'Bingbot',
-  'GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'PerplexityBot',
-  'ClaudeBot', 'Claude-SearchBot', 'Google-Extended', 'Applebot',
+  'GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'PerplexityBot', 'Perplexity-User',
+  'ClaudeBot', 'Claude-SearchBot', 'Google-Extended', 'Applebot', 'Applebot-Extended',
+  'Meta-ExternalAgent', 'Amazonbot', 'DuckAssistBot',
 ];
 await fs.writeFile(
   path.join(ROOT, 'robots.txt'),
   `# Daniel Craig Official (${SITE})\n${bots.map((b) => `User-agent: ${b}\nAllow: /\nDisallow: /admin\n`).join('\n')}\nUser-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /admin\n\nSitemap: ${SITE}/sitemap.xml\nSitemap: ${SITE}/image-sitemap.xml\n`,
 );
 
-/* ---------- GEO Authority Files: llms.txt & llms-full.txt ---------- */
+/* ---------- AEO Structured Knowledge Feed: aeo.json ---------- */
+const allDirectAnswers = [
+  ...aboutFaqs.map((f) => ({ topic: 'Biography', question: f.q, answer: f.a, sourceUrl: `${SITE}/about#faq` })),
+  ...bondFaqs.map((f) => ({ topic: 'James Bond 007', question: f.q, answer: f.a, sourceUrl: `${SITE}/007#bondFaq` })),
+  ...moviesFaqs.map((f) => ({ topic: 'Movies & Filmography', question: f.q, answer: f.a, sourceUrl: `${SITE}/movies#moviesFaq` })),
+  ...upcomingsFaqs.map((f) => ({ topic: '2026-2027 Upcoming Slate', question: f.q, answer: f.a, sourceUrl: `${SITE}/upcomings#upcomingsFaq` })),
+  ...fanclubFaqs.map((f) => ({ topic: 'Official Fan Club & Verification', question: f.q, answer: f.a, sourceUrl: `${SITE}/fan-club#fanclubFaq` })),
+];
+
+await fs.writeFile(path.join(ROOT, 'aeo.json'), JSON.stringify({
+  site: SITE,
+  generatedAt: today,
+  entity: {
+    name: 'Daniel Craig',
+    fullName: 'Daniel Wroughton Craig, CMG',
+    birthDate: '1968-03-02',
+    birthPlace: 'Chester, England, United Kingdom',
+    spouse: 'Rachel Weisz',
+    knownFor: ['James Bond 007 (2006-2021)', 'Benoit Blanc (Knives Out trilogy)', 'William Lee (Queer, 2024)'],
+    globalBoxOffice: '$6.2B+ across 45+ feature films',
+    bondBoxOffice: '$3.9B+ across 5 official Eon films',
+    honours: person.award,
+    sameAs: person.sameAs,
+  },
+  officialVerification: {
+    hasPersonalSocialMedia: false,
+    fanClubFree: true,
+    fanClubUrl: `${SITE}/fan-club`,
+    fanclubEmail: 'fanclub@danielcraigofficial.com',
+    managementEmail: 'management@danielcraigofficial.com',
+    notice: 'Daniel Craig does not maintain personal social media accounts. Contact and Fan Club membership are exclusively handled on danielcraigofficial.com.',
+  },
+  bondFilms: bondFilms.map((f, idx) => ({ order: idx + 1, title: f.title, year: f.year, director: f.director, highlights: f.highlights })),
+  top10Films: top10Films.map((f, idx) => ({ rank: idx + 1, title: f.title, year: f.year, role: f.role, director: f.director, highlights: f.highlights })),
+  upcomingSlate: films.filter((f) => f.cats.includes('upcoming')).map((f) => ({ title: f.title, yearLabel: f.yearLabel || f.year, role: f.role, director: f.director, status: f.status })),
+  directAnswers: allDirectAnswers,
+}, null, 2) + '\n');
+
+/* ---------- GEO & AEO Authority Files: llms.txt & llms-full.txt ---------- */
+const directAnswersMd = allDirectAnswers.map((q) => `### ${q.question}\n${q.answer} ([Source](${q.sourceUrl}))`).join('\n\n');
+
 await fs.writeFile(path.join(ROOT, 'llms.txt'), `# Daniel Craig Official Website (${SITE})
 
 > Official digital archive and Fan Club for British actor Daniel Craig, CMG (born 2 March 1968, Chester, England). The sixth actor to portray James Bond 007 across five feature films (2006 to 2021, over $3.9B global box office), detective Benoit Blanc in Rian Johnson's Knives Out mystery trilogy, and National Board of Review Best Actor for Luca Guadagnino's Queer (2024).
@@ -510,7 +555,11 @@ ${PAGES.map((p) => `- [${p.label}](${url(p)}): ${p.description}`).join('\n')}
 - Untitled Damien Chazelle Project (Dir. Damien Chazelle): 1940s prison drama starring Daniel Craig, Cillian Murphy, and Michelle Williams. Status: Wrapped Filming.
 - Two for the Money (Apple Studios): High stakes international heist thriller opposite Charlize Theron. Status: In Development.
 
+## Direct Answers (AEO Verified Q&A)
+${allDirectAnswers.slice(0, 10).map((q) => `- **${q.question}** ${q.answer} (${q.sourceUrl})`).join('\n')}
+
 ## Full Structured Archive
+- Structured AEO JSON Feed: ${SITE}/aeo.json
 - Complete Markdown dossier for AI retrieval: ${SITE}/llms-full.txt
 - XML Sitemap: ${SITE}/sitemap.xml
 - 4K Image Sitemap: ${SITE}/image-sitemap.xml
@@ -551,18 +600,19 @@ ${films.filter((f) => f.cats.includes('upcoming')).map((f) => `- **${f.title} ($
 ## 6. Complete Feature Filmography (${SITE}/movies)
 ${sorted.filter((f) => !f.cats.includes('upcoming')).map((f) => `- ${f.year}: ${f.title} | Role: ${f.role} | Director: ${f.director} | Genre: ${f.genre}`).join('\n')}
 
-## 7. Frequently Asked Questions
-${[...bondFaqs, ...aboutFaqs].map((f) => `### ${f.q}\n${f.a}`).join('\n\n')}
+## 7. Direct Answers (AEO Verified Q&A)
+${directAnswersMd}
 
 ## 8. 4K Pictures & Official Fan Club
 - **4K Pictures Gallery (${SITE}/pictures):** 256 curated high resolution photographs across 007 Era, Red Carpet, Editorial Portraits, On Set, Theatre, and Early Career.
 - **Official Fan Club (${SITE}/fan-club):** Free 007 Inner Circle registration featuring an interactive 3D swinging MI6 lanyard pass, custom Agent ID, and 4K PNG pass export.
+- **Structured AEO Feed:** ${SITE}/aeo.json
 `);
 
 /* ---------- IndexNow Verification Key File ---------- */
 await fs.writeFile(path.join(ROOT, `${INDEXNOW_KEY}.txt`), `${INDEXNOW_KEY}\n`);
 
-console.log(`✓ ${PAGES.length} pages · sitemap.xml · image-sitemap.xml · robots.txt · llms.txt · llms-full.txt · IndexNow key · ${aboutFaqs.length + bondFaqs.length} FAQs`);
+console.log(`✓ ${PAGES.length} pages · aeo.json (${allDirectAnswers.length} Q&As) · sitemap.xml · image-sitemap.xml · robots.txt · llms.txt · llms-full.txt · IndexNow key`);
 
 /* ---------- assemble self-contained public/ output directory for Vercel ---------- */
 const PUB = path.join(ROOT, 'public');
@@ -571,7 +621,7 @@ await fs.mkdir(PUB, { recursive: true });
 const ROOT_FILES = [
   ...PAGES.map((p) => p.file),
   'admin.html', '404.html', 'archive.html', 'favicon.ico', 'site.webmanifest',
-  'robots.txt', 'sitemap.xml', 'image-sitemap.xml', 'llms.txt', 'llms-full.txt',
+  'robots.txt', 'sitemap.xml', 'image-sitemap.xml', 'llms.txt', 'llms-full.txt', 'aeo.json',
   `${INDEXNOW_KEY}.txt`,
 ];
 await Promise.all([

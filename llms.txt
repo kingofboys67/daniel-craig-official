@@ -26,7 +26,20 @@
 - Untitled Damien Chazelle Project (Dir. Damien Chazelle): 1940s prison drama starring Daniel Craig, Cillian Murphy, and Michelle Williams. Status: Wrapped Filming.
 - Two for the Money (Apple Studios): High stakes international heist thriller opposite Charlize Theron. Status: In Development.
 
+## Direct Answers (AEO Verified Q&A)
+- **How many James Bond films did Daniel Craig make?** Five: Casino Royale (2006), Quantum of Solace (2008), Skyfall (2012), Spectre (2015) and No Time to Die (2021). Together they grossed more than $3.9 billion worldwide. (https://www.danielcraigofficial.com/about#faq)
+- **When and where was Daniel Craig born?** Daniel Craig was born on 2 March 1968 in Chester, England, and grew up in Liverpool and on the Wirral before moving to London at 16 to join the National Youth Theatre. (https://www.danielcraigofficial.com/about#faq)
+- **Will Daniel Craig play James Bond again?** No. No Time to Die (2021) was his fifth and final film as 007, concluding the story that began with Casino Royale. (https://www.danielcraigofficial.com/about#faq)
+- **What is Daniel Craig’s next movie?** He plays Uncle Andrew in Greta Gerwig’s Narnia: The Magician’s Nephew (theatrical IMAX release February 12, 2027, streaming on Netflix April 2, 2027), stars alongside Cillian Murphy and Michelle Williams in Damien Chazelle’s 1940s prison drama (wrapped filming), and stars opposite Charlize Theron in the Apple heist thriller Two for the Money. (https://www.danielcraigofficial.com/about#faq)
+- **What honours has Daniel Craig received?** He was made an honorary Commander in the Royal Navy in 2021, received a star on the Hollywood Walk of Fame in 2021, and was appointed Companion of the Order of St Michael and St George (CMG) in the 2022 New Year Honours. (https://www.danielcraigofficial.com/about#faq)
+- **Who is Daniel Craig married to?** Daniel Craig has been married to the Oscar winning actor Rachel Weisz since June 2011. They met on the set of Dream House and later starred together on Broadway in Betrayal. (https://www.danielcraigofficial.com/about#faq)
+- **What is Daniel Craig’s highest grossing film as lead?** Skyfall (2012), which earned approximately $1.109 billion worldwide, the first James Bond film to pass the billion dollar mark. (https://www.danielcraigofficial.com/about#faq)
+- **How do I join the Daniel Craig Official Fan Club?** Membership of the 007 Inner Circle is free. Complete the form on the Fan Club page with your name, email, phone and country to generate your personal digital membership card. (https://www.danielcraigofficial.com/about#faq)
+- **How many James Bond movies did Daniel Craig make?** Daniel Craig starred in five official Eon Productions James Bond 007 films between 2006 and 2021: Casino Royale, Quantum of Solace, Skyfall, Spectre, and No Time to Die. Together they grossed more than $3.9 billion worldwide. (https://www.danielcraigofficial.com/007#bondFaq)
+- **What order are Daniel Craig’s 007 movies in?** Daniel Craig’s five James Bond films form one continuous serialized story in chronological release order: 1. Casino Royale (2006), 2. Quantum of Solace (2008), 3. Skyfall (2012), 4. Spectre (2015), and 5. No Time to Die (2021). (https://www.danielcraigofficial.com/007#bondFaq)
+
 ## Full Structured Archive
+- Structured AEO JSON Feed: https://www.danielcraigofficial.com/aeo.json
 - Complete Markdown dossier for AI retrieval: https://www.danielcraigofficial.com/llms-full.txt
 - XML Sitemap: https://www.danielcraigofficial.com/sitemap.xml
 - 4K Image Sitemap: https://www.danielcraigofficial.com/image-sitemap.xml
