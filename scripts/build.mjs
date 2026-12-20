@@ -42,10 +42,10 @@ const TOP10_IDS = [
 const PAGES = [
   {
     key: 'home', file: 'index.html', route: '/', label: 'Home', num: '00', priority: '1.0', changefreq: 'weekly',
-    title: 'Daniel Craig Official | James Bond 007, Movies & Club',
-    ogTitle: 'Daniel Craig Official | James Bond 007, Movies & Fan Club',
-    description: 'Official Daniel Craig website & Fan Club. Explore his five James Bond 007 films, complete filmography, biography, 4K pictures, and 2026 to 2027 slate.',
-    keywords: 'Daniel Craig, Daniel Craig Official, Daniel Craig James Bond 007, Daniel Craig Official Website, Daniel Craig Fan Club',
+    title: 'Daniel Craig Official | 007 Movies, James Bond & Club',
+    ogTitle: 'Daniel Craig Official | 007 Movies, James Bond & Fan Club',
+    description: 'Official Daniel Craig website & Fan Club. Explore all 25 James Bond 007 movies in order, Craig’s full filmography, biography, 4K pictures, and 2027 slate.',
+    keywords: 'Daniel Craig, 007 Movies, James Bond 007 Movies, All 25 007 Movies, Daniel Craig Official, Daniel Craig James Bond 007, Daniel Craig Fan Club',
     preload: '<link rel="preload" href="/assets/media/portrait-cutout.png" as="image" fetchpriority="high">',
   },
   {
@@ -58,18 +58,18 @@ const PAGES = [
   },
   {
     key: '007', file: '007.html', route: '/007', label: '007', num: '02', priority: '0.9', changefreq: 'monthly',
-    title: 'Daniel Craig James Bond 007 | Five Films & Brand Legacy',
-    ogTitle: 'Daniel Craig James Bond 007 | Five Films & Brand Legacy',
-    description: 'Explore Daniel Craig as the sixth James Bond 007 across Casino Royale, Quantum of Solace, Skyfall, Spectre, and No Time to Die, plus 007 brand history.',
-    keywords: 'Daniel Craig James Bond, Daniel Craig 007 Movies, 007 Brand History, Casino Royale, Quantum of Solace, Skyfall, Spectre, No Time to Die, Sixth James Bond, Daniel Craig 007 Legacy',
+    title: '007 Movies in Order | All 25 James Bond & Craig Films',
+    ogTitle: '007 Movies in Order | All 25 James Bond & Daniel Craig Films',
+    description: 'Complete guide to all 25 official James Bond 007 movies in order (1962–2021), Daniel Craig’s 5 007 films, official trailers, box office, and 007 history.',
+    keywords: '007 Movies, James Bond 007 Movies, 007 Movies in Order, All 25 James Bond Movies, Daniel Craig 007 Movies, Casino Royale, Quantum of Solace, Skyfall, Spectre, No Time to Die, James Bond Actors, 007 Brand History',
     ogType: 'article',
   },
   {
     key: 'movies', file: 'movies.html', route: '/movies', label: 'Movies', num: '03', priority: '0.9', changefreq: 'weekly',
-    title: 'Daniel Craig Movies | Top 10 Ranked & Full Filmography',
-    ogTitle: 'Daniel Craig Movies | Top 10 Ranked & Full Filmography',
-    description: 'Complete Daniel Craig filmography & Top 10 ranked movies, from Skyfall and Casino Royale to Benoit Blanc in Knives Out, Wake Up Dead Man, and Queer.',
-    keywords: 'Daniel Craig Movies, Daniel Craig Filmography, Best Daniel Craig Movies Ranked, Top 10 Daniel Craig Films, Benoit Blanc Knives Out, Wake Up Dead Man, Queer Daniel Craig, The Girl with the Dragon Tattoo, Layer Cake',
+    title: 'Daniel Craig & 007 Movies | Top 10 Ranked & Filmography',
+    ogTitle: 'Daniel Craig & 007 Movies | Top 10 Ranked & Full Filmography',
+    description: 'Complete Daniel Craig filmography & Top 10 ranked movies, featuring all five James Bond 007 movies, Benoit Blanc in Knives Out, Wake Up Dead Man, and Queer.',
+    keywords: 'Daniel Craig Movies, 007 Movies, James Bond 007 Movies, Daniel Craig Filmography, Best Daniel Craig Movies Ranked, Top 10 Daniel Craig Films, Benoit Blanc Knives Out, Wake Up Dead Man, Queer Daniel Craig, The Girl with the Dragon Tattoo, Layer Cake',
   },
   {
     key: 'pictures', file: 'pictures.html', route: '/pictures', label: 'Pictures', num: '04', priority: '0.8', changefreq: 'monthly',
@@ -156,7 +156,7 @@ const person = {
     'Empire Award for Best Actor for Casino Royale (2007)',
     'Star on the Hollywood Walk of Fame (2021)',
   ],
-  knowsAbout: ['James Bond', '007', 'Cinema', 'British Theatre', 'Benoit Blanc'],
+  knowsAbout: ['James Bond', '007', '007 Movies', 'James Bond Movies', 'Cinema', 'British Theatre', 'Benoit Blanc'],
   sameAs: [
     'https://www.wikidata.org/wiki/Q4547',
     'https://en.wikipedia.org/wiki/Daniel_Craig',
@@ -272,11 +272,85 @@ const faqNode = (id, items) => ({
   mainEntity: items.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
 });
 
+const ALL_25_BOND_MOVIES = [
+  { order: 1, title: 'Dr. No', year: 1962, actor: 'Sean Connery', director: 'Terence Young' },
+  { order: 2, title: 'From Russia with Love', year: 1963, actor: 'Sean Connery', director: 'Terence Young' },
+  { order: 3, title: 'Goldfinger', year: 1964, actor: 'Sean Connery', director: 'Guy Hamilton' },
+  { order: 4, title: 'Thunderball', year: 1965, actor: 'Sean Connery', director: 'Terence Young' },
+  { order: 5, title: 'You Only Live Twice', year: 1967, actor: 'Sean Connery', director: 'Lewis Gilbert' },
+  { order: 6, title: 'On Her Majesty’s Secret Service', year: 1969, actor: 'George Lazenby', director: 'Peter R. Hunt' },
+  { order: 7, title: 'Diamonds Are Forever', year: 1971, actor: 'Sean Connery', director: 'Guy Hamilton' },
+  { order: 8, title: 'Live and Let Die', year: 1973, actor: 'Roger Moore', director: 'Guy Hamilton' },
+  { order: 9, title: 'The Man with the Golden Gun', year: 1974, actor: 'Roger Moore', director: 'Guy Hamilton' },
+  { order: 10, title: 'The Spy Who Loved Me', year: 1977, actor: 'Roger Moore', director: 'Lewis Gilbert' },
+  { order: 11, title: 'Moonraker', year: 1979, actor: 'Roger Moore', director: 'Lewis Gilbert' },
+  { order: 12, title: 'For Your Eyes Only', year: 1981, actor: 'Roger Moore', director: 'John Glen' },
+  { order: 13, title: 'Octopussy', year: 1983, actor: 'Roger Moore', director: 'John Glen' },
+  { order: 14, title: 'A View to a Kill', year: 1985, actor: 'Roger Moore', director: 'John Glen' },
+  { order: 15, title: 'The Living Daylights', year: 1987, actor: 'Timothy Dalton', director: 'John Glen' },
+  { order: 16, title: 'Licence to Kill', year: 1989, actor: 'Timothy Dalton', director: 'John Glen' },
+  { order: 17, title: 'GoldenEye', year: 1995, actor: 'Pierce Brosnan', director: 'Martin Campbell' },
+  { order: 18, title: 'Tomorrow Never Dies', year: 1997, actor: 'Pierce Brosnan', director: 'Roger Spottiswoode' },
+  { order: 19, title: 'The World Is Not Enough', year: 1999, actor: 'Pierce Brosnan', director: 'Michael Apted' },
+  { order: 20, title: 'Die Another Day', year: 2002, actor: 'Pierce Brosnan', director: 'Lee Tamahori' },
+  { order: 21, title: 'Casino Royale', year: 2006, actor: 'Daniel Craig', director: 'Martin Campbell', id: 'casino-royale' },
+  { order: 22, title: 'Quantum of Solace', year: 2008, actor: 'Daniel Craig', director: 'Marc Forster', id: 'quantum-of-solace' },
+  { order: 23, title: 'Skyfall', year: 2012, actor: 'Daniel Craig', director: 'Sam Mendes', id: 'skyfall' },
+  { order: 24, title: 'Spectre', year: 2015, actor: 'Daniel Craig', director: 'Sam Mendes', id: 'spectre' },
+  { order: 25, title: 'No Time to Die', year: 2021, actor: 'Daniel Craig', director: 'Cary Joji Fukunaga', id: 'no-time-to-die' },
+];
+
+const bondSeries = {
+  '@type': 'MovieSeries',
+  '@id': `${SITE}/007#series`,
+  name: 'James Bond 007 Movies',
+  alternateName: ['007 Movies', 'James Bond Film Series', 'Official Eon James Bond 007 Movies'],
+  url: `${SITE}/007`,
+  description: 'All 25 official Eon Productions James Bond 007 movies released from 1962 to 2021 across six actors: Sean Connery, George Lazenby, Roger Moore, Timothy Dalton, Pierce Brosnan, and Daniel Craig.',
+  startDate: '1962',
+  endDate: '2021',
+  numberOfEpisodes: ALL_25_BOND_MOVIES.length,
+  sameAs: [
+    'https://en.wikipedia.org/wiki/James_Bond_in_film',
+    'https://www.wikidata.org/wiki/Q2484680',
+  ],
+};
+
+const all25BondItemList = {
+  '@type': 'ItemList',
+  '@id': `${SITE}/007#heritage-index`,
+  name: 'All 25 Official James Bond 007 Movies in Chronological Order (1962–2021)',
+  numberOfItems: ALL_25_BOND_MOVIES.length,
+  itemListOrder: 'https://schema.org/ItemListOrderAscending',
+  itemListElement: ALL_25_BOND_MOVIES.map((m) => {
+    const craigFilm = m.id ? byId.get(m.id) : null;
+    return {
+      '@type': 'ListItem',
+      position: m.order,
+      item: craigFilm ? { ...movie(craigFilm), partOfSeries: { '@id': `${SITE}/007#series` } } : {
+        '@type': 'Movie',
+        name: m.title,
+        dateCreated: String(m.year),
+        datePublished: `${m.year}-01-01`,
+        director: { '@type': 'Person', name: m.director },
+        actor: {
+          '@type': 'PerformanceRole',
+          actor: { '@type': 'Person', name: m.actor },
+          characterName: 'James Bond (007)',
+          roleName: 'James Bond (007)',
+        },
+        genre: 'Action · Espionage',
+        partOfSeries: { '@id': `${SITE}/007#series` },
+      },
+    };
+  }),
+};
+
 const bondArticle = {
   '@type': 'Article',
   '@id': `${SITE}/007#article`,
-  headline: 'Daniel Craig as James Bond 007: The Complete Brand Dossier and Five Film Legacy',
-  description: 'In depth editorial dossier covering the origins of the 007 brand, how James Bond reshaped modern security cinema, Daniel Craig’s five films, all 25 official Eon movies, and iconic scene analysis.',
+  headline: 'James Bond 007 Movies in Order: All 25 Official Films & Daniel Craig’s Five-Film Legacy',
+  description: 'Complete editorial dossier of all 25 official Eon Productions James Bond 007 movies in chronological order (1962 to 2021), the origins of the 007 brand, Daniel Craig’s five films, trailers, box office, and iconic scene analysis.',
   image: [
     `${SITE}/assets/media/scenes/skyfall.jpg`,
     `${SITE}/assets/media/scenes/casino-royale.jpg`,
@@ -284,7 +358,7 @@ const bondArticle = {
   ],
   author: { '@id': `${SITE}/#organization` },
   publisher: { '@id': `${SITE}/#organization` },
-  about: [{ '@id': `${SITE}/#person` }, { '@type': 'Thing', name: 'James Bond 007' }],
+  about: [{ '@id': `${SITE}/#person` }, { '@id': `${SITE}/007#series` }, { '@type': 'Thing', name: '007 Movies' }],
   mainEntityOfPage: { '@id': `${SITE}/007#webpage` },
   speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.lede', '[data-aeo-answer]'] },
   datePublished: '2026-01-01',
@@ -312,8 +386,10 @@ const extra = {
   home: [person, organization, website],
   about: [person, faqNode('/about#faq', aboutFaqs)],
   '007': [
+    bondSeries,
     bondArticle,
-    itemList('Daniel Craig James Bond 007 Films', bondFilms, '/007#craig-films'),
+    itemList('Daniel Craig James Bond 007 Movies in Order', bondFilms, '/007#craig-films'),
+    all25BondItemList,
     faqNode('/007#faq', bondFaqs),
   ],
   movies: [
@@ -525,6 +601,7 @@ await fs.writeFile(path.join(ROOT, 'aeo.json'), JSON.stringify({
     notice: 'Daniel Craig does not maintain personal social media accounts. Contact and Fan Club membership are exclusively handled on danielcraigofficial.com.',
   },
   bondFilms: bondFilms.map((f, idx) => ({ order: idx + 1, title: f.title, year: f.year, director: f.director, highlights: f.highlights })),
+  all25BondMovies: ALL_25_BOND_MOVIES.map(({ order, title, year, actor, director }) => ({ order, title, year, actor, director })),
   top10Films: top10Films.map((f, idx) => ({ rank: idx + 1, title: f.title, year: f.year, role: f.role, director: f.director, highlights: f.highlights })),
   upcomingSlate: films.filter((f) => f.cats.includes('upcoming')).map((f) => ({ title: f.title, yearLabel: f.yearLabel || f.year, role: f.role, director: f.director, status: f.status })),
   directAnswers: allDirectAnswers,
@@ -555,8 +632,12 @@ ${PAGES.map((p) => `- [${p.label}](${url(p)}): ${p.description}`).join('\n')}
 - Untitled Damien Chazelle Project (Dir. Damien Chazelle): 1940s prison drama starring Daniel Craig, Cillian Murphy, and Michelle Williams. Status: Wrapped Filming.
 - Two for the Money (Apple Studios): High stakes international heist thriller opposite Charlize Theron. Status: In Development.
 
+## All 25 Official James Bond 007 Movies in Order (1962–2021)
+${ALL_25_BOND_MOVIES.map((m) => `${String(m.order).padStart(2, '0')}. ${m.title} (${m.year}) — ${m.actor} | Dir. ${m.director}`).join('\n')}
+Full interactive archive & Daniel Craig dossiers: ${SITE}/007
+
 ## Direct Answers (AEO Verified Q&A)
-${allDirectAnswers.slice(0, 10).map((q) => `- **${q.question}** ${q.answer} (${q.sourceUrl})`).join('\n')}
+${allDirectAnswers.slice(0, 14).map((q) => `- **${q.question}** ${q.answer} (${q.sourceUrl})`).join('\n')}
 
 ## Full Structured Archive
 - Structured AEO JSON Feed: ${SITE}/aeo.json
@@ -586,10 +667,13 @@ await fs.writeFile(path.join(ROOT, 'llms-full.txt'), `# Daniel Craig Official Fu
 3. **Becoming 007 (2005 to 2021):** Unveiled as the sixth James Bond on 14 October 2005 on the Thames. Delivered five serialized films culminating in Skyfall ($1.1B+, first billion dollar Bond) and No Time to Die (2021), plus the London 2012 Olympic Opening Ceremony short film with Queen Elizabeth II.
 4. **Reinvention & Legacy (2019 to Present):** Created detective Benoit Blanc across Knives Out (2019), Glass Onion (2022), and Wake Up Dead Man (2025), and won the National Board of Review Best Actor award for Luca Guadagnino's Queer (2024).
 
-## 3. James Bond 007 Brand & Five Film Dossier (${SITE}/007)
+## 3. James Bond 007 Movies & Five-Film Dossier (${SITE}/007)
 - **Brand Origins:** Born in Ian Fleming's 1953 novel Casino Royale and brought to cinema in 1962 by Albert R. Broccoli and Harry Saltzman (Eon Productions) with Dr. No.
 - **Security & Espionage Impact:** Daniel Craig grounded 007 in 21st century threats: illicit terror financing (Casino Royale), resource geopolitics (Quantum of Solace), MI6 cyberwarfare (Skyfall), global Nine Eyes mass surveillance (Spectre), and biometric nanotech biosecurity (No Time to Die).
+### Daniel Craig's Five 007 Movies in Order
 ${bondFilms.map((f, idx) => `- **Mission 0${idx + 1}: ${f.title} (${f.year})** | Director: ${f.director} | ${f.highlights}. ${f.synopsis}`).join('\n')}
+### All 25 Official James Bond 007 Movies in Chronological Order (1962–2021)
+${ALL_25_BOND_MOVIES.map((m) => `${String(m.order).padStart(2, '0')}. **${m.title} (${m.year})** | James Bond: ${m.actor} | Director: ${m.director}`).join('\n')}
 
 ## 4. Top 10 Ranked Daniel Craig Movies (${SITE}/movies)
 ${top10Films.map((f, i) => `${String(i + 1).padStart(2, '0')}. **${f.title} (${f.year})** | Role: ${f.role} | Director: ${f.director} | ${f.highlights}`).join('\n')}
